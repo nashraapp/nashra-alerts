@@ -1,0 +1,57 @@
+name: alerts
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One run at a time: a late run waits instead of pushing the same event twice.
+concurrency:
+  group: alerts
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore state
+        run: |
+          if git ls-remote --exit-code --heads origin state >/dev/null; then
+            git fetch --depth 1 origin state
+            mkdir -p state && git show origin/state:state.json > state/state.json
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet google-auth requests
+
+      - name: Tests
+        run: python -m unittest discover -s tests
+
+      - name: Check sources and push
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+          FCM_PROJECT_ID: ${{ vars.FCM_PROJECT_ID }}
+        run: python -m nashra_alerts.main
+
+      - name: Save state
+        if: always()
+        run: |
+          [ -f state/state.json ] || exit 0
+          cp state/state.json /tmp/state.json
+          git config user.name "nashra-alerts"
+          git config user.email "nashra-alerts@users.noreply.github.com"
+          git checkout --orphan state-new
+          git rm -rq --cached .
+          cp /tmp/state.json state.json
+          git add state.json
+          git commit -qm "State $(date -u +%FT%TZ)"
+          git push -qf origin state-new:state

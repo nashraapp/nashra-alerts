@@ -12,7 +12,7 @@ import urllib.request
 from .cells import topic
 from .rules import Event
 
-PROJECT_ID = os.environ.get("FCM_PROJECT_ID", "nashra-ai")
+PROJECT_ID = os.environ.get("FCM_PROJECT_ID") or "nashra-ai"  # an unset Actions variable arrives as ""
 SCOPE = "https://www.googleapis.com/auth/firebase.messaging"
 
 

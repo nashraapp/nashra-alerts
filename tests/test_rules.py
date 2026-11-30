@@ -150,7 +150,6 @@ class PushTest(unittest.TestCase):
         self.assertNotIn("apns", msgs[0])
         self.assertEqual("'area_120_124' in topics && 'android' in topics", msgs[0]["condition"])
         self.assertEqual("ع", msgs[1]["apns"]["payload"]["aps"]["alert"]["title"])
-        self.assertEqual(("القناطر الخيرية", "El Qanater"), (msgs[0]["data"]["area_ar"], msgs[0]["data"]["area_en"]))
 
     def test_sensitive_audience_in_condition(self):
         e = Event("k", "120_124", "dust_sensitive", "alert", "", "", "", "", NOW, "x", audience="dust_sensitive")

@@ -9,7 +9,7 @@ import json
 import os
 import urllib.request
 
-from .cells import CELLS, topic
+from .cells import topic
 from .rules import Event
 
 PROJECT_ID = os.environ.get("FCM_PROJECT_ID") or "nashra-ai"  # an unset Actions variable arrives as ""
@@ -65,9 +65,6 @@ def condition(event: Event, platform: str, lang: str | None = None) -> str:
     return " && ".join(parts)
 
 
-_names = {c.id: (c.name_ar, c.name_en) for c in CELLS}
-
-
 def messages(event: Event) -> list[dict]:
     data = {
         "key": event.key,
@@ -80,9 +77,6 @@ def messages(event: Event) -> list[dict]:
         "body_en": event.body_en,
         "expires": str(event.expires),
         "source": event.source,
-        # The town that names the area, so the app can say where without knowing the grid.
-        "area_ar": _names.get(event.cell, ("", ""))[0],
-        "area_en": _names.get(event.cell, ("", ""))[1],
     }
     android = {
         "condition": condition(event, "android"),

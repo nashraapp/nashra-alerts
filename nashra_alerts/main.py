@@ -68,7 +68,8 @@ def run(now: int) -> int:
     push = Push()
     new = [e for e in events if e.key not in sent]
     for event in new:
-        if push.send(event):
+        # A dry run sends nothing, so it must not mark anything as sent.
+        if push.send(event) and not push.dry_run:
             sent[event.key] = event.expires
     state["sent"] = sent
     state["last_run"] = {"at": now, "events": len(events), "pushed": len(new), "dry_run": push.dry_run}

@@ -1,7 +1,7 @@
 """Deterministic hazard rules. Pure: no network, no clock (time is passed in), so every threshold is tested.
 
-Levels: "info" (معلومة), "alert" (تنبيه), "critical" (تحذير مهم). Only "critical" may sound during the person's
-quiet hours, and only if they allowed it; the app decides that, the server only labels the level.
+Levels: "info" (معلومة), "alert" (تنبيه), "critical" (تحذير مهم). During the person's quiet hours the app shows
+only "critical" and drops the rest; the server only labels the level.
 
 The thresholds are Nashra's product thresholds, not the Egyptian Meteorological Authority's criteria. Forecast
 windows are hourly: "soon" means "within the next hours", never minutes.
@@ -9,6 +9,8 @@ windows are hourly: "soon" means "within the next hours", never minutes.
 
 import math
 from dataclasses import dataclass, field
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 from .cells import Cell
 
@@ -17,8 +19,29 @@ LTR = "⁦"  # left-to-right isolate: numbers and units stay readable inside Ara
 END = "⁩"
 
 
+CAIRO = ZoneInfo("Africa/Cairo")
+
+
 def n(value: float) -> str:
     return f"{LTR}{round(value)}{END}"
+
+
+def _clock(t: int) -> tuple[str, str]:
+    """An hour on Egypt's clock: ("⁦2⁩ م", "2 PM")."""
+    h = datetime.fromtimestamp(t, CAIRO).hour
+    twelve = h % 12 or 12
+    return f"{LTR}{twelve}{END} {'ص' if h < 12 else 'م'}", f"{twelve} {'AM' if h < 12 else 'PM'}"
+
+
+def when(rows: list[dict], now: int) -> tuple[str, str]:
+    """When the matching hourly rows happen, in words: ("دلوقتي ولحد ⁦5⁩ م", "now until 5 PM") or
+    ("من ⁦2⁩ م لـ⁦5⁩ م", "from 2 PM to 5 PM")."""
+    start, end = rows[0]["t"], rows[-1]["t"] + HOUR
+    end_ar, end_en = _clock(end)
+    if start <= now:
+        return f"دلوقتي ولحد {end_ar}", f"now until {end_en}"
+    start_ar, start_en = _clock(start)
+    return f"من {start_ar} لـ{end_ar}", f"from {start_en} to {end_en}"
 
 
 @dataclass(frozen=True)
@@ -69,6 +92,7 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
         first = (heavy_now or heavy3)[0]
         total3 = sum(_v(h, "precipitation") for h in soon3 if not math.isnan(_v(h, "precipitation")))
         critical = bool(heavy_now) or (total3 >= 30 and bool(near))
+        at_ar, at_en = when(heavy_now or heavy3, now)
         out.append(
             Event(
                 key=f"heavy_rain:{cell.id}:{first['t']}",
@@ -76,9 +100,9 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
                 kind="heavy_rain",
                 level="critical" if critical else "alert",
                 title_ar="مطر غزير متوقع",
-                body_ar="متوقع مطر غزير في منطقتك؛ ابعد عن أماكن تجمع الميه.",
+                body_ar=f"مطر غزير في منطقتك {at_ar}؛ ابعد عن أماكن تجمع الميه.",
                 title_en="Heavy rain expected",
-                body_en="Heavy rain is forecast in your area; keep away from places where water collects.",
+                body_en=f"Heavy rain in your area {at_en}; keep away from places where water collects.",
                 expires=expires,
                 source="Open-Meteo",
             )
@@ -87,6 +111,7 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
         for i, h in enumerate(soon2):
             prev = soon2[i - 1] if i > 0 else None
             if wet(h) and (prev is None or not wet(prev)):
+                at_ar, at_en = when([r for r in soon2[i:] if wet(r)], now)
                 out.append(
                     Event(
                         key=f"rain:{cell.id}:{h['t']}",
@@ -94,9 +119,9 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
                         kind="rain",
                         level="alert",
                         title_ar="مطر محتمل قريب",
-                        body_ar="التوقعات بتشير لمطر في منطقتك خلال ساعتين؛ خد شمسية لو هتخرج.",
+                        body_ar=f"مطر متوقع في منطقتك {at_ar}؛ خد شمسية لو هتخرج.",
                         title_en="Rain likely soon",
-                        body_en="The forecast shows rain in your area within two hours; take an umbrella if you go out.",
+                        body_en=f"Rain is forecast in your area {at_en}; take an umbrella if you go out.",
                         expires=expires,
                         source="Open-Meteo",
                     )
@@ -105,6 +130,7 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
 
     thunder = [h for h in soon3 if h.get("weather_code") in (95, 96, 97, 99)]
     if thunder:
+        at_ar, at_en = when(thunder, now)
         out.append(
             Event(
                 key=f"thunder:{cell.id}:{thunder[0]['t']}",
@@ -112,9 +138,9 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
                 kind="thunder",
                 level="critical" if thunder[0] in near else "alert",
                 title_ar="رعد وبرق محتملين",
-                body_ar="التوقعات بتشير لعواصف رعدية؛ لو سمعت رعد، ادخل مبنى مقفول.",
+                body_ar=f"عواصف رعدية متوقعة {at_ar}؛ لو سمعت رعد، ادخل مبنى مقفول.",
                 title_en="Thunderstorms possible",
-                body_en="Thunderstorms are forecast; if you hear thunder, go inside a closed building.",
+                body_en=f"Thunderstorms are forecast {at_en}; if you hear thunder, go inside a closed building.",
                 expires=expires,
                 source="Open-Meteo",
             )
@@ -123,6 +149,7 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
     dusty = [h for h in soon3 if _ge(h, "dust", 150) and (_ge(h, "wind_speed_10m", 30) or _ge(h, "wind_gusts_10m", 40))]
     if dusty:
         severe = any(_ge(h, "dust", 500) and _ge(h, "wind_gusts_10m", 60) for h in near)
+        at_ar, at_en = when(dusty, now)
         out.append(
             Event(
                 key=f"dusty_wind:{cell.id}:{dusty[0]['t']}",
@@ -130,9 +157,9 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
                 kind="dusty_wind",
                 level="critical" if severe else "alert",
                 title_ar="رياح محمّلة بالتراب متوقعة",
-                body_ar="التراب والرياح هيزيدوا في منطقتك؛ قلّل المجهود برّه لو التراب بيضايقك.",
+                body_ar=f"تراب ورياح في منطقتك {at_ar}؛ قلّل المجهود برّه لو التراب بيضايقك.",
                 title_en="Dusty winds expected",
-                body_en="Dust and wind will pick up in your area; limit effort outdoors if dust bothers you.",
+                body_en=f"Dust and wind in your area {at_en}; limit effort outdoors if dust bothers you.",
                 expires=expires,
                 source="CAMS via Open-Meteo",
             )
@@ -140,6 +167,7 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
     else:
         gusty = [h for h in soon3 if _ge(h, "wind_gusts_10m", 50)]
         if gusty:
+            at_ar, at_en = when(gusty, now)
             out.append(
                 Event(
                     key=f"wind:{cell.id}:{gusty[0]['t']}",
@@ -147,9 +175,9 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
                     kind="wind",
                     level="critical" if any(_ge(h, "wind_gusts_10m", 70) for h in near) else "alert",
                     title_ar="هبّات رياح قوية متوقعة",
-                    body_ar="ثبّت الحاجات الخفيفة في البلكونة، وخد بالك لو هتخرج.",
+                    body_ar=f"هبّات قوية {at_ar}؛ ثبّت الحاجات الخفيفة في البلكونة، وخد بالك لو هتخرج.",
                     title_en="Strong gusts expected",
-                    body_en="Secure light things on the balcony and take care if you go out.",
+                    body_en=f"Strong gusts {at_en}; secure light things on the balcony and take care if you go out.",
                     expires=expires,
                     source="Open-Meteo",
                 )
@@ -158,6 +186,7 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
     # «التراب بيضايقني»: a lower bar, only for people who turned it on.
     sensitive = [h for h in soon3 if _ge(h, "dust", 75) or _ge(h, "us_aqi", 101)]
     if sensitive and not dusty:
+        at_ar, at_en = when(sensitive, now)
         out.append(
             Event(
                 key=f"dust_sensitive:{cell.id}:{sensitive[0]['t']}",
@@ -165,9 +194,9 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
                 kind="dust_sensitive",
                 level="alert",
                 title_ar="الجو ممكن يضايق حساسيتك",
-                body_ar="متوقع تراب في منطقتك؛ قلّل المجهود برّه وقت زيادته.",
+                body_ar=f"تراب في الجو {at_ar}؛ قلّل المجهود برّه في الوقت ده.",
                 title_en="The air may bother your allergies",
-                body_en="Dust is forecast in your area; limit effort outdoors while it lasts.",
+                body_en=f"Dust in the air {at_en}; limit effort outdoors during that time.",
                 expires=expires,
                 source="CAMS via Open-Meteo",
                 audience="dust_sensitive",
@@ -184,6 +213,7 @@ def _temperature(cell: Cell, soon6: list[dict], near: list[dict], now: int) -> l
         a, b = soon6[i], soon6[i + 1]
         if _ge(a, "apparent_temperature", 40) and _ge(b, "apparent_temperature", 40):
             peak = max(_v(h, "apparent_temperature") for h in soon6 if not math.isnan(_v(h, "apparent_temperature")))
+            at_ar, at_en = when([h for h in soon6[i:] if _ge(h, "apparent_temperature", 40)], now)
             out.append(
                 Event(
                     key=f"heat:{cell.id}:{a['t']}",
@@ -191,9 +221,9 @@ def _temperature(cell: Cell, soon6: list[dict], near: list[dict], now: int) -> l
                     kind="heat",
                     level="critical" if peak >= 45 and a in near else "alert",
                     title_ar="حر شديد متوقع",
-                    body_ar=f"المحسوسة هتوصل {n(peak)}°؛ قلّل المجهود وقت الحر وخليك في مكان أبرد.",
+                    body_ar=f"المحسوسة هتوصل {n(peak)}° {at_ar}؛ قلّل المجهود وخليك في مكان أبرد.",
                     title_en="Extreme heat expected",
-                    body_en=f"It will feel like {round(peak)}°; limit effort in the heat and stay somewhere cooler.",
+                    body_en=f"It will feel like {round(peak)}° {at_en}; limit effort and stay somewhere cooler.",
                     expires=now + 6 * HOUR,
                     source="Open-Meteo",
                 )
@@ -203,6 +233,7 @@ def _temperature(cell: Cell, soon6: list[dict], near: list[dict], now: int) -> l
         a, b = soon6[i], soon6[i + 1]
         if _v(a, "apparent_temperature") <= 5 and _v(b, "apparent_temperature") <= 5:
             low = min(_v(h, "apparent_temperature") for h in soon6 if not math.isnan(_v(h, "apparent_temperature")))
+            at_ar, at_en = when([h for h in soon6[i:] if _v(h, "apparent_temperature") <= 5], now)
             out.append(
                 Event(
                     key=f"cold:{cell.id}:{a['t']}",
@@ -210,9 +241,9 @@ def _temperature(cell: Cell, soon6: list[dict], near: list[dict], now: int) -> l
                     kind="cold",
                     level="critical" if low <= 0 and a in near else "alert",
                     title_ar="برد شديد متوقع",
-                    body_ar=f"المحسوسة هتنزل لـ{n(low)}°؛ البس طبقات وقلّل الوقت برّه.",
+                    body_ar=f"المحسوسة هتنزل لـ{n(low)}° {at_ar}؛ البس طبقات وقلّل الوقت برّه.",
                     title_en="Severe cold expected",
-                    body_en=f"It will feel like {round(low)}°; wear layers and limit time outdoors.",
+                    body_en=f"It will feel like {round(low)}° {at_en}; wear layers and limit time outdoors.",
                     expires=now + 6 * HOUR,
                     source="Open-Meteo",
                 )

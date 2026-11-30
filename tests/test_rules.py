@@ -47,6 +47,16 @@ class CellTest(unittest.TestCase):
 
 
 class WeatherTest(unittest.TestCase):
+    def test_when_says_now_or_the_hours(self):
+        from nashra_alerts.rules import when
+
+        now_ar, now_en = when([hour(0), hour(1)], NOW)
+        self.assertTrue(now_ar.startswith("دلوقتي ولحد ") and now_en.startswith("now until "))
+        later_ar, later_en = when([hour(2), hour(4)], NOW)
+        self.assertTrue(later_ar.startswith("من ") and later_en.startswith("from "))
+        # 1_800_000_000 is 2027-01-15 08:00 UTC = 10 AM in Cairo; rows 2..4 cover 12 PM to 3 PM.
+        self.assertEqual("from 12 PM to 3 PM", later_en)
+
     def test_calm_day_has_no_events(self):
         self.assertEqual([], weather_events(CELL, [hour(i) for i in range(12)], NOW))
 

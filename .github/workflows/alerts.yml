@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
+    inputs:
+      test_cell:
+        description: "Send one test alert to this area cell (e.g. 120_124) instead of a normal run"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -40,6 +45,7 @@ jobs:
         env:
           FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
           FCM_PROJECT_ID: ${{ vars.FCM_PROJECT_ID }}
+          TEST_CELL: ${{ inputs.test_cell }}
         run: python -m nashra_alerts.main
 
       - name: Save state

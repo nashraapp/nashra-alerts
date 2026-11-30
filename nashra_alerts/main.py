@@ -5,6 +5,7 @@ the keys already pushed (until they expire) and a health record for each source.
 """
 
 import json
+import os
 import sys
 import time
 from datetime import datetime, timezone
@@ -78,5 +79,27 @@ def run(now: int) -> int:
     return 0
 
 
+def test_event(cell: str, now: int) -> rules.Event:
+    """A clearly labelled test alert for one area, to check delivery and the app's alert screen end to end."""
+    return rules.Event(
+        key=f"test:{cell}:{now}",
+        cell=cell,
+        kind="rain",
+        level="alert",
+        title_ar="تجربة من نشرة",
+        body_ar="ده تنبيه تجريبي للتأكد إن التنبيهات بتوصل؛ مفيش خطر.",
+        title_en="Nashra test",
+        body_en="This is a test alert to check delivery; there is no hazard.",
+        expires=now + 30 * 60,
+        source="Nashra test",
+    )
+
+
 if __name__ == "__main__":
-    sys.exit(run(int(time.time())))
+    now = int(time.time())
+    cell = os.environ.get("TEST_CELL", "").strip()
+    if cell:
+        ok = Push().send(test_event(cell, now))
+        print(f"test alert to {cell}: {'sent' if ok else 'failed'}")
+        sys.exit(0 if ok else 1)
+    sys.exit(run(now))

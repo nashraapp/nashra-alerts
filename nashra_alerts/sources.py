@@ -27,6 +27,8 @@ HOURLY = [
     "apparent_temperature",
 ]
 AIR_HOURLY = ["dust", "us_aqi"]
+# The default model for Egypt (ICON) missed the 2026-12-02 showers that ECMWF and GFS saw, so rain is read from all three.
+RAIN_MODELS = ["ecmwf_ifs025", "gfs_global", "icon_global"]
 
 
 def _get(url: str, params: dict | None = None) -> bytes:
@@ -50,19 +52,21 @@ def forecast(cells: list[Cell]) -> dict[str, dict]:
     }
     weather = json.loads(_get(FORECAST, {**common, "hourly": ",".join(HOURLY)}))
     air = json.loads(_get(AIR, {**common, "hourly": ",".join(AIR_HOURLY)}))
-    if isinstance(weather, dict):
-        weather = [weather]
-    if isinstance(air, dict):
-        air = [air]
+    rain = json.loads(_get(FORECAST, {**common, "hourly": "precipitation", "models": ",".join(RAIN_MODELS)}))
+    weather, air, rain = ([x] if isinstance(x, dict) else x for x in (weather, air, rain))
     out: dict[str, dict] = {}
-    for cell, w, a in zip(cells, weather, air, strict=True):
+    for cell, w, a, r in zip(cells, weather, air, rain, strict=True):
         hourly = dict(w["hourly"])
         times = hourly.pop("time")
         air_by_time = dict(zip(a["hourly"]["time"], zip(a["hourly"]["dust"], a["hourly"]["us_aqi"], strict=True)))
+        rain_by_time = {
+            t: [r["hourly"][f"precipitation_{m}"][i] for m in RAIN_MODELS] for i, t in enumerate(r["hourly"]["time"])
+        }
         hours = []
         for i, t in enumerate(times):
             dust, aqi = air_by_time.get(t, (None, None))
-            hours.append({"t": t, **{k: hourly[k][i] for k in HOURLY}, "dust": dust, "us_aqi": aqi})
+            row = {k: hourly[k][i] for k in HOURLY}
+            hours.append({"t": t, **row, "dust": dust, "us_aqi": aqi, "rain_models": rain_by_time.get(t, [])})
         out[cell.id] = {"hours": hours}
     return out
 

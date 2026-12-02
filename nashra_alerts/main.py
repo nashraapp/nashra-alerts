@@ -34,6 +34,12 @@ def save(state: dict) -> None:
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True))
 
 
+def episode(event: rules.Event) -> str:
+    """Weather keys move with the hour as rain goes on; one push per kind and area until the last one expires.
+    Quakes and official warnings are separate events and keep their own keys."""
+    return "" if event.kind in ("earthquake", "official") else f"episode:{event.kind}:{event.cell}"
+
+
 def run(now: int) -> int:
     state = load()
     health = state.setdefault("health", {})
@@ -67,11 +73,13 @@ def run(now: int) -> int:
 
     sent = {k: v for k, v in state["sent"].items() if v > now}
     push = Push()
-    new = [e for e in events if e.key not in sent]
+    new = [e for e in events if e.key not in sent and episode(e) not in sent]
     for event in new:
         # A dry run sends nothing, so it must not mark anything as sent.
         if push.send(event) and not push.dry_run:
             sent[event.key] = event.expires
+            if episode(event):
+                sent[episode(event)] = event.expires
     state["sent"] = sent
     state["last_run"] = {"at": now, "events": len(events), "pushed": len(new), "dry_run": push.dry_run}
     save(state)

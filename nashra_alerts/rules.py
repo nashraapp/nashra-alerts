@@ -74,6 +74,11 @@ def _ge(h: dict, key: str, limit: float) -> bool:
     return _v(h, key) >= limit  # NaN compares False: a missing value never triggers
 
 
+def agree(h: dict, mm: float) -> bool:
+    """At least two forecast models give [mm] or more of rain in this hour."""
+    return sum(1 for v in h.get("rain_models") or [] if v is not None and v >= mm) >= 2
+
+
 def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
     out: list[Event] = []
     near = _window(hours, now, 1)
@@ -82,12 +87,14 @@ def weather_events(cell: Cell, hours: list[dict], now: int) -> list[Event]:
     soon6 = _window(hours, now, 6)
     expires = now + 3 * HOUR
 
-    # Rain: a wet hour within two hours that follows a dry one (or starts the window).
+    # Rain: a wet hour within two hours that follows a dry one (or starts the window). Two of the three models
+    # agreeing is enough; Egypt's showers are short and the probability rarely reaches 60%.
     def wet(h: dict) -> bool:
-        return _ge(h, "precipitation_probability", 60) and _ge(h, "precipitation", 0.3)
+        likely = _ge(h, "precipitation_probability", 60) and _ge(h, "precipitation", 0.3)
+        return likely or agree(h, 0.1)
 
     heavy_now = [h for h in near if _ge(h, "precipitation", 10)]
-    heavy3 = [h for h in soon3 if _ge(h, "precipitation", 4)]
+    heavy3 = [h for h in soon3 if _ge(h, "precipitation", 4) or agree(h, 2)]
     if heavy_now or heavy3:
         first = (heavy_now or heavy3)[0]
         total3 = sum(_v(h, "precipitation") for h in soon3 if not math.isnan(_v(h, "precipitation")))

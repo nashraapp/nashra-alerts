@@ -69,6 +69,18 @@ class WeatherTest(unittest.TestCase):
         later = weather_events(CELL, hours, NOW + 10 * 60)
         self.assertEqual(events[0].key, later[0].key)
 
+    def test_two_models_agreeing_on_light_rain_is_announced(self):
+        hours = [hour(0), hour(1, precipitation=0.1, precipitation_probability=30, rain_models=[0.4, 0.3, 0.0])]
+        self.assertEqual(["rain"], kinds(weather_events(CELL, hours, NOW)))
+
+    def test_one_model_alone_is_quiet(self):
+        hours = [hour(1, precipitation=0.1, precipitation_probability=30, rain_models=[0.0, 0.8, 0.0])]
+        self.assertEqual([], weather_events(CELL, hours, NOW))
+
+    def test_two_models_agreeing_on_two_mm_is_heavy(self):
+        hours = [hour(1, precipitation=0.5, rain_models=[2.5, 3.0, 0.2])]
+        self.assertEqual(["heavy_rain"], kinds(weather_events(CELL, hours, NOW)))
+
     def test_unlikely_rain_or_cloud_alone_is_quiet(self):
         hours = [hour(0, cloud_cover=100, precipitation=0.5, precipitation_probability=40)]
         self.assertEqual([], weather_events(CELL, hours, NOW))
@@ -158,3 +170,13 @@ class PushTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EpisodeTest(unittest.TestCase):
+    def test_rain_moving_hour_to_hour_is_one_episode_but_quakes_are_not(self):
+        from nashra_alerts.main import episode
+
+        rain = [Event(f"rain:120_124:{t}", "120_124", "rain", "alert", "ع", "ب", "T", "B", NOW, "x") for t in (1, 2)]
+        self.assertEqual(episode(rain[0]), episode(rain[1]))
+        quake = Event("quake:1:120_124", "120_124", "earthquake", "alert", "ع", "ب", "T", "B", NOW, "x")
+        self.assertEqual("", episode(quake))

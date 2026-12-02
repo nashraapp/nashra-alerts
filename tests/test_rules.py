@@ -111,8 +111,8 @@ class QuakeTest(unittest.TestCase):
 
     def test_old_quakes_are_ignored(self):
         q = {"id": "emsc:1", "source": "EMSC", "time": "x", "mag": 5.8, "lat": CELL.lat, "lon": CELL.lon}
-        self.assertTrue(quake_events([CELL], [q], NOW, lambda _: NOW - 60))
-        self.assertFalse(quake_events([CELL], [q], NOW, lambda _: NOW - 40 * 60))
+        self.assertTrue(quake_events([CELL], [q], NOW, lambda _: NOW - 50 * 60))
+        self.assertFalse(quake_events([CELL], [q], NOW, lambda _: NOW - 70 * 60))
 
 
 class WarningTest(unittest.TestCase):

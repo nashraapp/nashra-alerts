@@ -272,10 +272,11 @@ def quake_level(mag: float, dist_km: float) -> str | None:
 
 
 def quake_events(cells: list[Cell], quakes: list[dict], now: int, event_time) -> list[Event]:
-    """[event_time] turns a quake's time string into unix seconds. Only events at most 30 minutes old."""
+    """[event_time] turns a quake's time string into unix seconds. Only events at most an hour old: catalogs publish
+    quakes outside the US about 20 minutes late, and an older one is history, not news."""
     out = []
     for q in quakes:
-        if now - event_time(q["time"]) > 30 * 60:
+        if now - event_time(q["time"]) > HOUR:
             continue
         for cell in cells:
             d = km(cell.lat, cell.lon, q["lat"], q["lon"])

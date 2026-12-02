@@ -13,7 +13,7 @@ TIMEOUT = 30
 
 EMA_FEED = "https://cap-sources.s3.amazonaws.com/eg-ema-ar/rss.xml"
 EMSC_QUERY = "https://www.seismicportal.eu/fdsnws/event/1/query"
-USGS_FEED = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_hour.geojson"
+USGS_FEED = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
 FORECAST = "https://api.open-meteo.com/v1/forecast"
 AIR = "https://air-quality-api.open-meteo.com/v1/air-quality"
 
@@ -71,14 +71,14 @@ def forecast(cells: list[Cell]) -> dict[str, dict]:
 
 
 def earthquakes(now: datetime) -> list[dict]:
-    """Events of the last hour around Egypt, newest first: {id, source, time, mag, lat, lon, place}."""
+    """Events of the last two hours around Egypt, newest first: {id, source, time, mag, lat, lon, place}."""
     try:
         data = json.loads(
             _get(
                 EMSC_QUERY,
                 {
                     "format": "json",
-                    "starttime": (now - timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%S"),
+                    "starttime": (now - timedelta(hours=2)).strftime("%Y-%m-%dT%H:%M:%S"),
                     "minmagnitude": 3.5,
                     "minlat": 18,
                     "maxlat": 37,

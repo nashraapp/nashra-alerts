@@ -1,8 +1,10 @@
 name: alerts
 
+# GitHub starts scheduled runs hours late, so one run stays up for almost six hours and checks every five minutes.
+# Before it stops it starts the next run; the hourly schedule only restarts the loop if that chain breaks.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       test_cell:
@@ -12,25 +14,19 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
-# One run at a time: a late run waits instead of pushing the same event twice.
+# One loop at a time: a late run waits instead of pushing the same event twice. Test alerts don't wait for it.
 concurrency:
-  group: alerts
+  group: ${{ inputs.test_cell && 'alerts-test' || 'alerts' }}
   cancel-in-progress: false
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
-
-      - name: Restore state
-        run: |
-          if git ls-remote --exit-code --heads origin state >/dev/null; then
-            git fetch --depth 1 origin state
-            mkdir -p state && git show origin/state:state.json > state/state.json
-          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -41,23 +37,42 @@ jobs:
       - name: Tests
         run: python -m unittest discover -s tests
 
-      - name: Check sources and push
+      - name: Test alert
+        if: inputs.test_cell
         env:
           FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
           FCM_PROJECT_ID: ${{ vars.FCM_PROJECT_ID }}
           TEST_CELL: ${{ inputs.test_cell }}
         run: python -m nashra_alerts.main
 
-      - name: Save state
-        if: always()
+      - name: Check sources every five minutes
+        if: ${{ !inputs.test_cell }}
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+          FCM_PROJECT_ID: ${{ vars.FCM_PROJECT_ID }}
         run: |
-          [ -f state/state.json ] || exit 0
-          cp state/state.json /tmp/state.json
           git config user.name "nashra-alerts"
           git config user.email "nashra-alerts@users.noreply.github.com"
-          git checkout --orphan state-new
-          git rm -rq --cached .
-          cp /tmp/state.json state.json
-          git add state.json
-          git commit -qm "State $(date -u +%FT%TZ)"
-          git push -qf origin state-new:state
+          if git ls-remote --exit-code --heads origin state >/dev/null; then
+            git fetch -q --depth 1 origin state
+            mkdir -p state && git show origin/state:state.json > state/state.json
+          fi
+          end=$((SECONDS + 340 * 60))
+          while [ $SECONDS -lt $end ]; do
+            started=$SECONDS
+            python -m nashra_alerts.main || echo "run failed"
+            if [ -f state/state.json ]; then
+              # Keep only the latest state on the `state` branch, without touching the checkout.
+              blob=$(git hash-object -w state/state.json)
+              tree=$(printf '100644 blob %s\tstate.json\n' "$blob" | git mktree)
+              commit=$(git commit-tree "$tree" -m "State $(date -u +%FT%TZ)")
+              git push -qf origin "$commit:refs/heads/state" || echo "state push failed"
+            fi
+            sleep $((300 - (SECONDS - started) > 0 ? 300 - (SECONDS - started) : 0))
+          done
+
+      - name: Start the next loop
+        if: ${{ !inputs.test_cell && !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run alerts.yml --ref "${{ github.ref_name }}"

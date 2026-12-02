@@ -180,3 +180,20 @@ class EpisodeTest(unittest.TestCase):
         self.assertEqual(episode(rain[0]), episode(rain[1]))
         quake = Event("quake:1:120_124", "120_124", "earthquake", "alert", "ع", "ب", "T", "B", NOW, "x")
         self.assertEqual("", episode(quake))
+
+
+class CrowdTest(unittest.TestCase):
+    def test_three_installs_in_fifteen_minutes_make_one_info_rain_alert(self):
+        from nashra_alerts.rules import crowd_events
+
+        r = [{"cell": "120_124", "install": i, "at": NOW - 60} for i in ("a", "b", "c", "a")]
+        events = crowd_events(r, NOW)
+        self.assertEqual([("rain", "info", "community_reports")], [(e.kind, e.level, e.source) for e in events])
+
+    def test_two_installs_or_old_reports_stay_quiet(self):
+        from nashra_alerts.rules import crowd_events
+
+        two = [{"cell": "120_124", "install": i, "at": NOW - 60} for i in ("a", "b", "b")]
+        old = [{"cell": "120_124", "install": i, "at": NOW - 20 * 60} for i in ("a", "b", "c")]
+        self.assertEqual([], crowd_events(two, NOW))
+        self.assertEqual([], crowd_events(old, NOW))

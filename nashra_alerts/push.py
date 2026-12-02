@@ -13,7 +13,8 @@ from .cells import topic
 from .rules import Event
 
 PROJECT_ID = os.environ.get("FCM_PROJECT_ID") or "nashra-ai"  # an unset Actions variable arrives as ""
-SCOPE = "https://www.googleapis.com/auth/firebase.messaging"
+# Messaging to push; datastore to read and clean up the rain reports people send from the app.
+SCOPES = ["https://www.googleapis.com/auth/firebase.messaging", "https://www.googleapis.com/auth/datastore"]
 
 
 class Push:
@@ -24,7 +25,7 @@ class Push:
             from google.auth.transport.requests import Request
             from google.oauth2 import service_account
 
-            creds = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=[SCOPE])
+            creds = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=SCOPES)
             creds.refresh(Request())
             self.token = creds.token
 

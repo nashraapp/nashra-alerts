@@ -11,12 +11,13 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import rules, sources
+from . import reports, rules, sources
 from .cells import CELLS
 from .push import Push
 
 STATE = Path("state/state.json")
 FORECAST_EVERY = 60 * 60
+HOUR_S = 60 * 60
 
 
 def parse_time(value: str) -> int:
@@ -37,7 +38,9 @@ def save(state: dict) -> None:
 def episode(event: rules.Event) -> str:
     """Weather keys move with the hour as rain goes on; one push per kind and area until the last one expires.
     Quakes and official warnings are separate events and keep their own keys."""
-    return "" if event.kind in ("earthquake", "official") else f"episode:{event.kind}:{event.cell}"
+    if event.kind in ("earthquake", "official"):
+        return ""
+    return f"episode:{event.key.split(':')[0]}:{event.cell}"  # people's rain reports don't wait for forecast rain
 
 
 def run(now: int) -> int:
@@ -71,8 +74,16 @@ def run(now: int) -> int:
     if warnings:
         events += rules.warning_events(warnings, CELLS, now, parse_time)
 
-    sent = {k: v for k, v in state["sent"].items() if v > now}
     push = Push()
+    if not push.dry_run:
+        crowd = checked("rain-reports", lambda: reports.recent(push.token, now))
+        if crowd:
+            events += rules.crowd_events(crowd, now)
+        if now - state.get("reports_cleaned", 0) >= HOUR_S:
+            if checked("rain-reports-clean", lambda: reports.clean(push.token, now)) is not None:
+                state["reports_cleaned"] = now
+
+    sent = {k: v for k, v in state["sent"].items() if v > now}
     new = [e for e in events if e.key not in sent and episode(e) not in sent]
     for event in new:
         # A dry run sends nothing, so it must not mark anything as sent.

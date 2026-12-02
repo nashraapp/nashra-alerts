@@ -310,6 +310,38 @@ def quake_events(cells: list[Cell], quakes: list[dict], now: int, event_time) ->
     return out
 
 
+# --- Rain reports from people -----------------------------------------------------------------------------------
+
+CROWD_WINDOW = 15 * 60
+CROWD_MIN = 3
+
+
+def crowd_events(reports: list[dict], now: int) -> list[Event]:
+    """Rain in a cell once three different installs reported it in the last 15 minutes. Reports never make it
+    heavy or critical: they say it is raining, not how much."""
+    installs: dict[str, set[str]] = {}
+    for r in reports:
+        if now - CROWD_WINDOW <= r["at"] <= now:
+            installs.setdefault(r["cell"], set()).add(r["install"])
+    return [
+        Event(
+            key=f"crowd_rain:{cell}:{now // CROWD_WINDOW}",
+            cell=cell,
+            kind="rain",
+            level="info",
+            title_ar="بتمطر دلوقتي حواليك",
+            body_ar="وصلتنا بلاغات مطر من الناس في منطقة بيتك خلال آخر ربع ساعة. دي بلاغات، مش توقعات.",
+            title_en="Rain reported nearby",
+            body_en="People have reported rain around your home in the last 15 minutes. These are community reports, not a forecast.",
+            expires=now + HOUR,
+            source="community_reports",
+            extra={"reports": len(ids)},
+        )
+        for cell, ids in sorted(installs.items())
+        if len(ids) >= CROWD_MIN
+    ]
+
+
 # --- Official warnings (EMA CAP) ---------------------------------------------------------------------------------
 
 

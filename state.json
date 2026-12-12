@@ -1,0 +1,7551 @@
+{
+ "forecast": {
+  "cells": {
+   "100_139": {
+    "hours": [
+     {
+      "apparent_temperature": 22.2,
+      "cloud_cover": 100,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 43,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.3,
+      "wind_speed_10m": 14.3
+     },
+     {
+      "apparent_temperature": 22.6,
+      "cloud_cover": 95,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 43,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.3,
+      "wind_speed_10m": 13.5
+     },
+     {
+      "apparent_temperature": 22.5,
+      "cloud_cover": 80,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 42,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.3,
+      "wind_speed_10m": 14.2
+     },
+     {
+      "apparent_temperature": 22.1,
+      "cloud_cover": 100,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 42,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 14.6
+     },
+     {
+      "apparent_temperature": 22.0,
+      "cloud_cover": 100,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 43,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 12.3
+     },
+     {
+      "apparent_temperature": 22.5,
+      "cloud_cover": 93,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 45,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.7,
+      "wind_speed_10m": 8.4
+     },
+     {
+      "apparent_temperature": 22.6,
+      "cloud_cover": 53,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 45,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.0,
+      "wind_speed_10m": 5.6
+     },
+     {
+      "apparent_temperature": 22.2,
+      "cloud_cover": 76,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 45,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 5.2
+     },
+     {
+      "apparent_temperature": 20.9,
+      "cloud_cover": 48,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 44,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.8,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 19.8,
+      "cloud_cover": 48,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 42,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 9.3
+     },
+     {
+      "apparent_temperature": 19.6,
+      "cloud_cover": 45,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 41,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.4,
+      "wind_speed_10m": 9.2
+     },
+     {
+      "apparent_temperature": 19.5,
+      "cloud_cover": 47,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 41,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.7,
+      "wind_speed_10m": 8.3
+     }
+    ]
+   },
+   "101_122": {
+    "hours": [
+     {
+      "apparent_temperature": 19.4,
+      "cloud_cover": 67,
+      "dust": 72.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 20.0,
+      "cloud_cover": 48,
+      "dust": 56.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 4.8
+     },
+     {
+      "apparent_temperature": 19.9,
+      "cloud_cover": 48,
+      "dust": 46.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 12.2,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 19.0,
+      "cloud_cover": 51,
+      "dust": 38.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 55,
+      "weather_code": 2,
+      "wind_gusts_10m": 16.6,
+      "wind_speed_10m": 10.3
+     },
+     {
+      "apparent_temperature": 17.8,
+      "cloud_cover": 63,
+      "dust": 31.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 54,
+      "weather_code": 2,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 10.5
+     },
+     {
+      "apparent_temperature": 16.8,
+      "cloud_cover": 51,
+      "dust": 25.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 54,
+      "weather_code": 2,
+      "wind_gusts_10m": 16.2,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 15.5,
+      "cloud_cover": 50,
+      "dust": 20.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 54,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 14.4,
+      "cloud_cover": 16,
+      "dust": 16.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 53,
+      "weather_code": 1,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 13.1,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 53,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 8.5
+     },
+     {
+      "apparent_temperature": 12.6,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 53,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.7,
+      "wind_speed_10m": 8.5
+     },
+     {
+      "apparent_temperature": 12.0,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 53,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 11.2,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 53,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 6.2
+     }
+    ]
+   },
+   "102_130": {
+    "hours": [
+     {
+      "apparent_temperature": 21.3,
+      "cloud_cover": 80,
+      "dust": 25.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 79,
+      "weather_code": 2,
+      "wind_gusts_10m": 6.1,
+      "wind_speed_10m": 1.8
+     },
+     {
+      "apparent_temperature": 21.8,
+      "cloud_cover": 69,
+      "dust": 31.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 79,
+      "weather_code": 2,
+      "wind_gusts_10m": 7.9,
+      "wind_speed_10m": 2.9
+     },
+     {
+      "apparent_temperature": 21.8,
+      "cloud_cover": 73,
+      "dust": 47.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 80,
+      "weather_code": 2,
+      "wind_gusts_10m": 7.9,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 21.1,
+      "cloud_cover": 74,
+      "dust": 72.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 80,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 5.5
+     },
+     {
+      "apparent_temperature": 19.7,
+      "cloud_cover": 69,
+      "dust": 101.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 80,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.8,
+      "wind_speed_10m": 5.0
+     },
+     {
+      "apparent_temperature": 17.9,
+      "cloud_cover": 50,
+      "dust": 136.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 81,
+      "weather_code": 2,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 17.2,
+      "cloud_cover": 46,
+      "dust": 174.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 82,
+      "weather_code": 2,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 2.4
+     },
+     {
+      "apparent_temperature": 17.0,
+      "cloud_cover": 49,
+      "dust": 202.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 83,
+      "weather_code": 2,
+      "wind_gusts_10m": 2.9,
+      "wind_speed_10m": 2.1
+     },
+     {
+      "apparent_temperature": 16.3,
+      "cloud_cover": 53,
+      "dust": 215.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 85,
+      "weather_code": 2,
+      "wind_gusts_10m": 4.0,
+      "wind_speed_10m": 3.2
+     },
+     {
+      "apparent_temperature": 14.7,
+      "cloud_cover": 54,
+      "dust": 218.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 86,
+      "weather_code": 2,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.6
+     },
+     {
+      "apparent_temperature": 13.4,
+      "cloud_cover": 60,
+      "dust": 217.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 87,
+      "weather_code": 2,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 5.3
+     },
+     {
+      "apparent_temperature": 13.1,
+      "cloud_cover": 51,
+      "dust": 213.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 88,
+      "weather_code": 2,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 5.1
+     }
+    ]
+   },
+   "104_130": {
+    "hours": [
+     {
+      "apparent_temperature": 19.9,
+      "cloud_cover": 68,
+      "dust": 21.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 72,
+      "weather_code": 2,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 7.4
+     },
+     {
+      "apparent_temperature": 20.1,
+      "cloud_cover": 79,
+      "dust": 32.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 72,
+      "weather_code": 2,
+      "wind_gusts_10m": 18.7,
+      "wind_speed_10m": 9.4
+     },
+     {
+      "apparent_temperature": 20.3,
+      "cloud_cover": 82,
+      "dust": 60.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 72,
+      "weather_code": 3,
+      "wind_gusts_10m": 18.7,
+      "wind_speed_10m": 8.8
+     },
+     {
+      "apparent_temperature": 20.4,
+      "cloud_cover": 75,
+      "dust": 98.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 73,
+      "weather_code": 2,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 7.4
+     },
+     {
+      "apparent_temperature": 19.3,
+      "cloud_cover": 67,
+      "dust": 131.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 73,
+      "weather_code": 2,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 17.9,
+      "cloud_cover": 50,
+      "dust": 157.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 74,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.9,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 51,
+      "dust": 177.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 75,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 5.2
+     },
+     {
+      "apparent_temperature": 15.1,
+      "cloud_cover": 47,
+      "dust": 189.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 76,
+      "weather_code": 2,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 5.4
+     },
+     {
+      "apparent_temperature": 14.3,
+      "cloud_cover": 55,
+      "dust": 187.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 78,
+      "weather_code": 2,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.4
+     },
+     {
+      "apparent_temperature": 13.8,
+      "cloud_cover": 56,
+      "dust": 175.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 78,
+      "weather_code": 2,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 12.9,
+      "cloud_cover": 45,
+      "dust": 162.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 79,
+      "weather_code": 2,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 12.0,
+      "cloud_cover": 32,
+      "dust": 150.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 79,
+      "weather_code": 1,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 5.1
+     }
+    ]
+   },
+   "106_126": {
+    "hours": [
+     {
+      "apparent_temperature": 18.7,
+      "cloud_cover": 71,
+      "dust": 676.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 128,
+      "weather_code": 2,
+      "wind_gusts_10m": 19.8,
+      "wind_speed_10m": 8.7
+     },
+     {
+      "apparent_temperature": 18.3,
+      "cloud_cover": 69,
+      "dust": 840.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 130,
+      "weather_code": 2,
+      "wind_gusts_10m": 25.6,
+      "wind_speed_10m": 11.8
+     },
+     {
+      "apparent_temperature": 18.1,
+      "cloud_cover": 49,
+      "dust": 787.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.13,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 132,
+      "weather_code": 2,
+      "wind_gusts_10m": 26.3,
+      "wind_speed_10m": 11.7
+     },
+     {
+      "apparent_temperature": 17.7,
+      "cloud_cover": 48,
+      "dust": 616.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.13,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 134,
+      "weather_code": 2,
+      "wind_gusts_10m": 25.2,
+      "wind_speed_10m": 10.5
+     },
+     {
+      "apparent_temperature": 16.7,
+      "cloud_cover": 41,
+      "dust": 448.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.13,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 133,
+      "weather_code": 1,
+      "wind_gusts_10m": 22.0,
+      "wind_speed_10m": 7.2
+     },
+     {
+      "apparent_temperature": 14.9,
+      "cloud_cover": 27,
+      "dust": 313.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 130,
+      "weather_code": 1,
+      "wind_gusts_10m": 13.7,
+      "wind_speed_10m": 5.6
+     },
+     {
+      "apparent_temperature": 13.1,
+      "cloud_cover": 30,
+      "dust": 181.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 125,
+      "weather_code": 1,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 5.4
+     },
+     {
+      "apparent_temperature": 11.6,
+      "cloud_cover": 4,
+      "dust": 86.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 118,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 5.4
+     },
+     {
+      "apparent_temperature": 10.3,
+      "cloud_cover": 0,
+      "dust": 49.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 113,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 5.8
+     },
+     {
+      "apparent_temperature": 9.3,
+      "cloud_cover": 0,
+      "dust": 48.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 108,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 5.6
+     },
+     {
+      "apparent_temperature": 8.7,
+      "cloud_cover": 0,
+      "dust": 50.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 105,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 4.8
+     },
+     {
+      "apparent_temperature": 8.0,
+      "cloud_cover": 0,
+      "dust": 46.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 102,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.4
+     }
+    ]
+   },
+   "108_124": {
+    "hours": [
+     {
+      "apparent_temperature": 17.6,
+      "cloud_cover": 66,
+      "dust": 63.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 90,
+      "weather_code": 2,
+      "wind_gusts_10m": 14.4,
+      "wind_speed_10m": 5.6
+     },
+     {
+      "apparent_temperature": 18.1,
+      "cloud_cover": 64,
+      "dust": 84.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 89,
+      "weather_code": 2,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 8.0
+     },
+     {
+      "apparent_temperature": 17.9,
+      "cloud_cover": 43,
+      "dust": 112.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 86,
+      "weather_code": 1,
+      "wind_gusts_10m": 20.5,
+      "wind_speed_10m": 9.3
+     },
+     {
+      "apparent_temperature": 17.4,
+      "cloud_cover": 0,
+      "dust": 142.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 85,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.5,
+      "wind_speed_10m": 9.5
+     },
+     {
+      "apparent_temperature": 16.3,
+      "cloud_cover": 6,
+      "dust": 156.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 83,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.2,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 14.6,
+      "cloud_cover": 0,
+      "dust": 141.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 82,
+      "weather_code": 0,
+      "wind_gusts_10m": 12.6,
+      "wind_speed_10m": 4.4
+     },
+     {
+      "apparent_temperature": 12.8,
+      "cloud_cover": 0,
+      "dust": 110.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 80,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.9,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 11.5,
+      "cloud_cover": 0,
+      "dust": 85.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 79,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 10.5,
+      "cloud_cover": 0,
+      "dust": 74.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 78,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 3.9
+     },
+     {
+      "apparent_temperature": 9.6,
+      "cloud_cover": 0,
+      "dust": 68.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 78,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 9.0,
+      "cloud_cover": 0,
+      "dust": 63.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 77,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 8.6,
+      "cloud_cover": 0,
+      "dust": 58.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 77,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.1,
+      "wind_speed_10m": 3.2
+     }
+    ]
+   },
+   "109_135": {
+    "hours": [
+     {
+      "apparent_temperature": 19.3,
+      "cloud_cover": 81,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 38,
+      "weather_code": 2,
+      "wind_gusts_10m": 29.9,
+      "wind_speed_10m": 14.1
+     },
+     {
+      "apparent_temperature": 19.3,
+      "cloud_cover": 74,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 38,
+      "weather_code": 2,
+      "wind_gusts_10m": 29.2,
+      "wind_speed_10m": 15.6
+     },
+     {
+      "apparent_temperature": 19.2,
+      "cloud_cover": 100,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.43,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 38,
+      "weather_code": 3,
+      "wind_gusts_10m": 30.6,
+      "wind_speed_10m": 14.8
+     },
+     {
+      "apparent_temperature": 18.8,
+      "cloud_cover": 100,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.43,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 38,
+      "weather_code": 3,
+      "wind_gusts_10m": 27.4,
+      "wind_speed_10m": 14.5
+     },
+     {
+      "apparent_temperature": 18.3,
+      "cloud_cover": 71,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.43,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 39,
+      "weather_code": 2,
+      "wind_gusts_10m": 27.0,
+      "wind_speed_10m": 12.2
+     },
+     {
+      "apparent_temperature": 17.8,
+      "cloud_cover": 50,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.07,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 41,
+      "weather_code": 2,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 10.9
+     },
+     {
+      "apparent_temperature": 17.0,
+      "cloud_cover": 49,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.07,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 42,
+      "weather_code": 2,
+      "wind_gusts_10m": 19.8,
+      "wind_speed_10m": 11.0
+     },
+     {
+      "apparent_temperature": 16.8,
+      "cloud_cover": 38,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.07,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 42,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 10.2
+     },
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 44,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 41,
+      "weather_code": 2,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 9.0
+     },
+     {
+      "apparent_temperature": 15.7,
+      "cloud_cover": 36,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 41,
+      "weather_code": 1,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 8.6
+     },
+     {
+      "apparent_temperature": 15.5,
+      "cloud_cover": 39,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 39,
+      "weather_code": 1,
+      "wind_gusts_10m": 15.1,
+      "wind_speed_10m": 7.6
+     },
+     {
+      "apparent_temperature": 15.3,
+      "cloud_cover": 38,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 38,
+      "weather_code": 1,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 7.9
+     }
+    ]
+   },
+   "111_137": {
+    "hours": [
+     {
+      "apparent_temperature": 20.4,
+      "cloud_cover": 76,
+      "dust": 15.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.5,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 35,
+      "weather_code": 2,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 11.1
+     },
+     {
+      "apparent_temperature": 20.5,
+      "cloud_cover": 100,
+      "dust": 13.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.5,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 36,
+      "weather_code": 3,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 9.5
+     },
+     {
+      "apparent_temperature": 20.4,
+      "cloud_cover": 100,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.77,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 37,
+      "weather_code": 3,
+      "wind_gusts_10m": 15.5,
+      "wind_speed_10m": 7.9
+     },
+     {
+      "apparent_temperature": 20.2,
+      "cloud_cover": 92,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.77,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 39,
+      "weather_code": 3,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 6.5
+     },
+     {
+      "apparent_temperature": 19.9,
+      "cloud_cover": 91,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.77,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 40,
+      "weather_code": 3,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 19.6,
+      "cloud_cover": 68,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 42,
+      "weather_code": 2,
+      "wind_gusts_10m": 9.4,
+      "wind_speed_10m": 4.6
+     },
+     {
+      "apparent_temperature": 18.6,
+      "cloud_cover": 49,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 42,
+      "weather_code": 2,
+      "wind_gusts_10m": 7.9,
+      "wind_speed_10m": 5.5
+     },
+     {
+      "apparent_temperature": 17.6,
+      "cloud_cover": 46,
+      "dust": 13.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 42,
+      "weather_code": 2,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 6.6
+     },
+     {
+      "apparent_temperature": 16.5,
+      "cloud_cover": 45,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 41,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.8,
+      "wind_speed_10m": 7.6
+     },
+     {
+      "apparent_temperature": 16.3,
+      "cloud_cover": 51,
+      "dust": 16.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 41,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 45,
+      "dust": 16.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 40,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.8,
+      "wind_speed_10m": 7.1
+     },
+     {
+      "apparent_temperature": 16.0,
+      "cloud_cover": 42,
+      "dust": 15.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 39,
+      "weather_code": 1,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 6.8
+     }
+    ]
+   },
+   "112_123": {
+    "hours": [
+     {
+      "apparent_temperature": 17.8,
+      "cloud_cover": 0,
+      "dust": 145.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 74,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 7.4
+     },
+     {
+      "apparent_temperature": 17.6,
+      "cloud_cover": 0,
+      "dust": 188.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 74,
+      "weather_code": 0,
+      "wind_gusts_10m": 19.8,
+      "wind_speed_10m": 8.4
+     },
+     {
+      "apparent_temperature": 17.3,
+      "cloud_cover": 0,
+      "dust": 178.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 73,
+      "weather_code": 0,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 8.0
+     },
+     {
+      "apparent_temperature": 16.9,
+      "cloud_cover": 0,
+      "dust": 141.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 72,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 6.6
+     },
+     {
+      "apparent_temperature": 15.5,
+      "cloud_cover": 0,
+      "dust": 106.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 71,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.8,
+      "wind_speed_10m": 4.5
+     },
+     {
+      "apparent_temperature": 13.4,
+      "cloud_cover": 0,
+      "dust": 85.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 3.8
+     },
+     {
+      "apparent_temperature": 12.0,
+      "cloud_cover": 0,
+      "dust": 67.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 69,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 10.6,
+      "cloud_cover": 0,
+      "dust": 52.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 68,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 3.7
+     },
+     {
+      "apparent_temperature": 9.7,
+      "cloud_cover": 0,
+      "dust": 40.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 68,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 2.9
+     },
+     {
+      "apparent_temperature": 9.1,
+      "cloud_cover": 0,
+      "dust": 30.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.7,
+      "wind_speed_10m": 3.0
+     },
+     {
+      "apparent_temperature": 8.6,
+      "cloud_cover": 0,
+      "dust": 22.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.3,
+      "wind_speed_10m": 2.9
+     },
+     {
+      "apparent_temperature": 8.5,
+      "cloud_cover": 0,
+      "dust": 16.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.0,
+      "wind_speed_10m": 2.1
+     }
+    ]
+   },
+   "112_134": {
+    "hours": [
+     {
+      "apparent_temperature": 16.1,
+      "cloud_cover": 100,
+      "dust": 3.0,
+      "precipitation": 0.1,
+      "precipitation_probability": 5,
+      "rain_models": [
+       0.57,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 24,
+      "weather_code": 61,
+      "wind_gusts_10m": 13.0,
+      "wind_speed_10m": 6.7
+     },
+     {
+      "apparent_temperature": 17.4,
+      "cloud_cover": 100,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.57,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 24,
+      "weather_code": 3,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 8.9
+     },
+     {
+      "apparent_temperature": 17.7,
+      "cloud_cover": 72,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.33,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 27,
+      "weather_code": 2,
+      "wind_gusts_10m": 13.7,
+      "wind_speed_10m": 7.1
+     },
+     {
+      "apparent_temperature": 17.9,
+      "cloud_cover": 81,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.33,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 31,
+      "weather_code": 3,
+      "wind_gusts_10m": 12.2,
+      "wind_speed_10m": 6.5
+     },
+     {
+      "apparent_temperature": 17.6,
+      "cloud_cover": 62,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.33,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 35,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 7.1
+     },
+     {
+      "apparent_temperature": 17.1,
+      "cloud_cover": 44,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 38,
+      "weather_code": 2,
+      "wind_gusts_10m": 12.6,
+      "wind_speed_10m": 8.4
+     },
+     {
+      "apparent_temperature": 16.7,
+      "cloud_cover": 36,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 39,
+      "weather_code": 1,
+      "wind_gusts_10m": 15.5,
+      "wind_speed_10m": 10.2
+     },
+     {
+      "apparent_temperature": 15.9,
+      "cloud_cover": 40,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 39,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 12.6
+     },
+     {
+      "apparent_temperature": 15.9,
+      "cloud_cover": 42,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 38,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 11.6
+     },
+     {
+      "apparent_temperature": 15.7,
+      "cloud_cover": 40,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 37,
+      "weather_code": 1,
+      "wind_gusts_10m": 17.6,
+      "wind_speed_10m": 11.3
+     },
+     {
+      "apparent_temperature": 15.8,
+      "cloud_cover": 35,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 36,
+      "weather_code": 1,
+      "wind_gusts_10m": 16.9,
+      "wind_speed_10m": 9.3
+     },
+     {
+      "apparent_temperature": 15.9,
+      "cloud_cover": 12,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 35,
+      "weather_code": 1,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 8.4
+     }
+    ]
+   },
+   "116_102": {
+    "hours": [
+     {
+      "apparent_temperature": 16.0,
+      "cloud_cover": 0,
+      "dust": 47.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 47,
+      "weather_code": 0,
+      "wind_gusts_10m": 16.2,
+      "wind_speed_10m": 8.7
+     },
+     {
+      "apparent_temperature": 16.0,
+      "cloud_cover": 0,
+      "dust": 60.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 44,
+      "weather_code": 0,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 10.7
+     },
+     {
+      "apparent_temperature": 15.5,
+      "cloud_cover": 0,
+      "dust": 56.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 43,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 13.0
+     },
+     {
+      "apparent_temperature": 15.2,
+      "cloud_cover": 0,
+      "dust": 43.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 42,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 12.7
+     },
+     {
+      "apparent_temperature": 14.7,
+      "cloud_cover": 0,
+      "dust": 33.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 41,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.2,
+      "wind_speed_10m": 11.0
+     },
+     {
+      "apparent_temperature": 14.3,
+      "cloud_cover": 0,
+      "dust": 29.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 40,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 13.2,
+      "cloud_cover": 0,
+      "dust": 27.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 39,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 3.4
+     },
+     {
+      "apparent_temperature": 11.4,
+      "cloud_cover": 0,
+      "dust": 25.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.4,
+      "wind_speed_10m": 3.8
+     },
+     {
+      "apparent_temperature": 10.2,
+      "cloud_cover": 10,
+      "dust": 21.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 37,
+      "weather_code": 1,
+      "wind_gusts_10m": 5.4,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 9.1,
+      "cloud_cover": 30,
+      "dust": 17.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 37,
+      "weather_code": 1,
+      "wind_gusts_10m": 6.1,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 8.5,
+      "cloud_cover": 0,
+      "dust": 13.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 36,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.6
+     },
+     {
+      "apparent_temperature": 8.4,
+      "cloud_cover": 0,
+      "dust": 10.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 35,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.4
+     }
+    ]
+   },
+   "116_124": {
+    "hours": [
+     {
+      "apparent_temperature": 17.7,
+      "cloud_cover": 0,
+      "dust": 96.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 6.8
+     },
+     {
+      "apparent_temperature": 17.4,
+      "cloud_cover": 0,
+      "dust": 126.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 7.9
+     },
+     {
+      "apparent_temperature": 17.4,
+      "cloud_cover": 0,
+      "dust": 133.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 16.9,
+      "wind_speed_10m": 7.5
+     },
+     {
+      "apparent_temperature": 16.8,
+      "cloud_cover": 0,
+      "dust": 127.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 7.1
+     },
+     {
+      "apparent_temperature": 15.1,
+      "cloud_cover": 0,
+      "dust": 118.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.4,
+      "wind_speed_10m": 5.5
+     },
+     {
+      "apparent_temperature": 12.6,
+      "cloud_cover": 0,
+      "dust": 108.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 11.0,
+      "cloud_cover": 0,
+      "dust": 94.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 10.5,
+      "cloud_cover": 0,
+      "dust": 81.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 1.9
+     },
+     {
+      "apparent_temperature": 10.2,
+      "cloud_cover": 0,
+      "dust": 70.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 2.9,
+      "wind_speed_10m": 2.3
+     },
+     {
+      "apparent_temperature": 9.3,
+      "cloud_cover": 0,
+      "dust": 59.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.3,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 8.5,
+      "cloud_cover": 0,
+      "dust": 50.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.3,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 7.8,
+      "cloud_cover": 0,
+      "dust": 42.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.0,
+      "wind_speed_10m": 2.3
+     }
+    ]
+   },
+   "117_123": {
+    "hours": [
+     {
+      "apparent_temperature": 17.8,
+      "cloud_cover": 0,
+      "dust": 69.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 66,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 17.4,
+      "cloud_cover": 0,
+      "dust": 91.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 8.0
+     },
+     {
+      "apparent_temperature": 17.1,
+      "cloud_cover": 0,
+      "dust": 89.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 7.6
+     },
+     {
+      "apparent_temperature": 16.4,
+      "cloud_cover": 0,
+      "dust": 74.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 6.5
+     },
+     {
+      "apparent_temperature": 14.7,
+      "cloud_cover": 0,
+      "dust": 58.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 12.2,
+      "cloud_cover": 0,
+      "dust": 43.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 11.4,
+      "cloud_cover": 0,
+      "dust": 26.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 3.4
+     },
+     {
+      "apparent_temperature": 11.1,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.0,
+      "wind_speed_10m": 2.9
+     },
+     {
+      "apparent_temperature": 10.5,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.0,
+      "wind_speed_10m": 2.7
+     },
+     {
+      "apparent_temperature": 10.0,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 3.2,
+      "wind_speed_10m": 2.6
+     },
+     {
+      "apparent_temperature": 9.0,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.0,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 8.0,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 67,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.7,
+      "wind_speed_10m": 3.7
+     }
+    ]
+   },
+   "119_123": {
+    "hours": [
+     {
+      "apparent_temperature": 15.1,
+      "cloud_cover": 29,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 51,
+      "weather_code": 1,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 8.7
+     },
+     {
+      "apparent_temperature": 15.0,
+      "cloud_cover": 13,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 51,
+      "weather_code": 1,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 8.7
+     },
+     {
+      "apparent_temperature": 14.9,
+      "cloud_cover": 3,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 51,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.2,
+      "wind_speed_10m": 8.3
+     },
+     {
+      "apparent_temperature": 14.7,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 51,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 6.2
+     },
+     {
+      "apparent_temperature": 14.0,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 51,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.0,
+      "wind_speed_10m": 4.5
+     },
+     {
+      "apparent_temperature": 13.2,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 51,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 2.8
+     },
+     {
+      "apparent_temperature": 12.7,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 51,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.0,
+      "wind_speed_10m": 1.4
+     },
+     {
+      "apparent_temperature": 12.4,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 51,
+      "weather_code": 0,
+      "wind_gusts_10m": 2.9,
+      "wind_speed_10m": 0.4
+     },
+     {
+      "apparent_temperature": 11.7,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 52,
+      "weather_code": 0,
+      "wind_gusts_10m": 1.4,
+      "wind_speed_10m": 1.0
+     },
+     {
+      "apparent_temperature": 10.7,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 52,
+      "weather_code": 0,
+      "wind_gusts_10m": 2.9,
+      "wind_speed_10m": 2.1
+     },
+     {
+      "apparent_temperature": 9.7,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 53,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.0,
+      "wind_speed_10m": 2.6
+     },
+     {
+      "apparent_temperature": 9.0,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 53,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.3,
+      "wind_speed_10m": 2.6
+     }
+    ]
+   },
+   "119_125": {
+    "hours": [
+     {
+      "apparent_temperature": 17.2,
+      "cloud_cover": 21,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 88,
+      "weather_code": 1,
+      "wind_gusts_10m": 16.9,
+      "wind_speed_10m": 6.4
+     },
+     {
+      "apparent_temperature": 17.0,
+      "cloud_cover": 4,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 7.0
+     },
+     {
+      "apparent_temperature": 16.9,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.0,
+      "wind_speed_10m": 6.4
+     },
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 16.6,
+      "wind_speed_10m": 6.8
+     },
+     {
+      "apparent_temperature": 15.4,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 15.5,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 13.7,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 87,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.4,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 12.5,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 87,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.4,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 11.0,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 87,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 8.9,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.9
+     },
+     {
+      "apparent_temperature": 8.0,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 89,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 7.4,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 91,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 7.1,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 93,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.4,
+      "wind_speed_10m": 4.3
+     }
+    ]
+   },
+   "119_130": {
+    "hours": [
+     {
+      "apparent_temperature": 16.8,
+      "cloud_cover": 35,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 65,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 7.9
+     },
+     {
+      "apparent_temperature": 16.9,
+      "cloud_cover": 17,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 65,
+      "weather_code": 1,
+      "wind_gusts_10m": 21.2,
+      "wind_speed_10m": 9.0
+     },
+     {
+      "apparent_temperature": 16.8,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 21.2,
+      "wind_speed_10m": 9.3
+     },
+     {
+      "apparent_temperature": 16.3,
+      "cloud_cover": 19,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 64,
+      "weather_code": 1,
+      "wind_gusts_10m": 20.5,
+      "wind_speed_10m": 9.2
+     },
+     {
+      "apparent_temperature": 15.8,
+      "cloud_cover": 13,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 64,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 6.8
+     },
+     {
+      "apparent_temperature": 14.8,
+      "cloud_cover": 0,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 4.5
+     },
+     {
+      "apparent_temperature": 14.0,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 13.0,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.8,
+      "wind_speed_10m": 3.2
+     },
+     {
+      "apparent_temperature": 11.9,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.7,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 10.7,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 62,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.0,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 9.6,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 62,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.1,
+      "wind_speed_10m": 3.7
+     },
+     {
+      "apparent_temperature": 8.6,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 62,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.9,
+      "wind_speed_10m": 4.3
+     }
+    ]
+   },
+   "120_124": {
+    "hours": [
+     {
+      "apparent_temperature": 17.4,
+      "cloud_cover": 36,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 167,
+      "weather_code": 1,
+      "wind_gusts_10m": 16.9,
+      "wind_speed_10m": 6.0
+     },
+     {
+      "apparent_temperature": 17.3,
+      "cloud_cover": 18,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 167,
+      "weather_code": 1,
+      "wind_gusts_10m": 18.7,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 17.1,
+      "cloud_cover": 12,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 167,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 6.5
+     },
+     {
+      "apparent_temperature": 16.5,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 167,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.6,
+      "wind_speed_10m": 6.2
+     },
+     {
+      "apparent_temperature": 15.9,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 167,
+      "weather_code": 0,
+      "wind_gusts_10m": 15.5,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 14.9,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 167,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 2.7
+     },
+     {
+      "apparent_temperature": 14.0,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 167,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.0,
+      "wind_speed_10m": 2.5
+     },
+     {
+      "apparent_temperature": 13.1,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 167,
+      "weather_code": 0,
+      "wind_gusts_10m": 3.6,
+      "wind_speed_10m": 2.0
+     },
+     {
+      "apparent_temperature": 12.4,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 166,
+      "weather_code": 0,
+      "wind_gusts_10m": 2.5,
+      "wind_speed_10m": 0.8
+     },
+     {
+      "apparent_temperature": 11.4,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 164,
+      "weather_code": 0,
+      "wind_gusts_10m": 1.4,
+      "wind_speed_10m": 1.4
+     },
+     {
+      "apparent_temperature": 10.3,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 163,
+      "weather_code": 0,
+      "wind_gusts_10m": 2.9,
+      "wind_speed_10m": 2.3
+     },
+     {
+      "apparent_temperature": 9.1,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 161,
+      "weather_code": 0,
+      "wind_gusts_10m": 3.2,
+      "wind_speed_10m": 2.7
+     }
+    ]
+   },
+   "120_125": {
+    "hours": [
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 33,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 154,
+      "weather_code": 1,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 6.5
+     },
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 26,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 154,
+      "weather_code": 1,
+      "wind_gusts_10m": 22.0,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 16.5,
+      "cloud_cover": 8,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 154,
+      "weather_code": 1,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 15.8,
+      "cloud_cover": 4,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 154,
+      "weather_code": 0,
+      "wind_gusts_10m": 21.2,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 15.0,
+      "cloud_cover": 7,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 154,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 13.7,
+      "cloud_cover": 15,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 154,
+      "weather_code": 1,
+      "wind_gusts_10m": 12.2,
+      "wind_speed_10m": 3.4
+     },
+     {
+      "apparent_temperature": 13.3,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 154,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.4,
+      "wind_speed_10m": 2.6
+     },
+     {
+      "apparent_temperature": 12.9,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 154,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 0.8
+     },
+     {
+      "apparent_temperature": 12.2,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 153,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.7,
+      "wind_speed_10m": 1.1
+     },
+     {
+      "apparent_temperature": 11.4,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 151,
+      "weather_code": 0,
+      "wind_gusts_10m": 3.6,
+      "wind_speed_10m": 2.0
+     },
+     {
+      "apparent_temperature": 10.4,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 148,
+      "weather_code": 0,
+      "wind_gusts_10m": 3.6,
+      "wind_speed_10m": 3.1
+     },
+     {
+      "apparent_temperature": 9.8,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 145,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.0,
+      "wind_speed_10m": 3.3
+     }
+    ]
+   },
+   "121_124": {
+    "hours": [
+     {
+      "apparent_temperature": 17.2,
+      "cloud_cover": 29,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 18.7,
+      "wind_speed_10m": 7.9
+     },
+     {
+      "apparent_temperature": 17.0,
+      "cloud_cover": 28,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 9.0
+     },
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 17,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 8.7
+     },
+     {
+      "apparent_temperature": 16.0,
+      "cloud_cover": 17,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.8,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 14.2,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 95,
+      "weather_code": 0,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 5.0
+     },
+     {
+      "apparent_temperature": 12.3,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 95,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 11.1,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 95,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 10.1,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 95,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 9.3,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 96,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 8.6,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 96,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 7.9,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 97,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 7.3,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 98,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 4.3
+     }
+    ]
+   },
+   "121_126": {
+    "hours": [
+     {
+      "apparent_temperature": 16.1,
+      "cloud_cover": 27,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 16.6,
+      "wind_speed_10m": 7.7
+     },
+     {
+      "apparent_temperature": 16.0,
+      "cloud_cover": 23,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 17.6,
+      "wind_speed_10m": 8.2
+     },
+     {
+      "apparent_temperature": 15.7,
+      "cloud_cover": 8,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 8.8
+     },
+     {
+      "apparent_temperature": 15.7,
+      "cloud_cover": 11,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 95,
+      "weather_code": 1,
+      "wind_gusts_10m": 16.6,
+      "wind_speed_10m": 6.9
+     },
+     {
+      "apparent_temperature": 15.2,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 95,
+      "weather_code": 0,
+      "wind_gusts_10m": 12.6,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 14.2,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 96,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.8,
+      "wind_speed_10m": 3.1
+     },
+     {
+      "apparent_temperature": 12.1,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 96,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 5.8
+     },
+     {
+      "apparent_temperature": 11.3,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 96,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 10.7,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 96,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 3.5
+     },
+     {
+      "apparent_temperature": 10.1,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 95,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.8,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 9.6,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 94,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.8,
+      "wind_speed_10m": 3.3
+     },
+     {
+      "apparent_temperature": 9.2,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 94,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.4,
+      "wind_speed_10m": 3.3
+     }
+    ]
+   },
+   "122_124": {
+    "hours": [
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 36,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 87,
+      "weather_code": 1,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 9.8
+     },
+     {
+      "apparent_temperature": 16.4,
+      "cloud_cover": 45,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 87,
+      "weather_code": 2,
+      "wind_gusts_10m": 24.5,
+      "wind_speed_10m": 10.3
+     },
+     {
+      "apparent_temperature": 16.0,
+      "cloud_cover": 39,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 87,
+      "weather_code": 1,
+      "wind_gusts_10m": 23.8,
+      "wind_speed_10m": 9.7
+     },
+     {
+      "apparent_temperature": 15.6,
+      "cloud_cover": 18,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 88,
+      "weather_code": 1,
+      "wind_gusts_10m": 22.3,
+      "wind_speed_10m": 7.4
+     },
+     {
+      "apparent_temperature": 13.8,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 16.2,
+      "wind_speed_10m": 5.2
+     },
+     {
+      "apparent_temperature": 11.8,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 4.9
+     },
+     {
+      "apparent_temperature": 10.6,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 9.5,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 8.6,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 88,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 8.0,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 89,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 7.4,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 89,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 6.7,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 90,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 4.5
+     }
+    ]
+   },
+   "122_126": {
+    "hours": [
+     {
+      "apparent_temperature": 17.2,
+      "cloud_cover": 39,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 110,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 7.7
+     },
+     {
+      "apparent_temperature": 17.2,
+      "cloud_cover": 47,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 110,
+      "weather_code": 2,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 7.2
+     },
+     {
+      "apparent_temperature": 16.9,
+      "cloud_cover": 46,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 110,
+      "weather_code": 2,
+      "wind_gusts_10m": 19.8,
+      "wind_speed_10m": 7.6
+     },
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 35,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 111,
+      "weather_code": 1,
+      "wind_gusts_10m": 18.4,
+      "wind_speed_10m": 6.2
+     },
+     {
+      "apparent_temperature": 14.9,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 111,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 4.5
+     },
+     {
+      "apparent_temperature": 12.2,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 111,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 5.8
+     },
+     {
+      "apparent_temperature": 10.6,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 111,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 5.8
+     },
+     {
+      "apparent_temperature": 9.6,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 110,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 5.1
+     },
+     {
+      "apparent_temperature": 8.6,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 110,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 5.1
+     },
+     {
+      "apparent_temperature": 7.7,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 110,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 5.4
+     },
+     {
+      "apparent_temperature": 7.2,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 111,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 5.2
+     },
+     {
+      "apparent_temperature": 6.6,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 111,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 4.6
+     }
+    ]
+   },
+   "122_129": {
+    "hours": [
+     {
+      "apparent_temperature": 16.9,
+      "cloud_cover": 37,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 82,
+      "weather_code": 1,
+      "wind_gusts_10m": 14.8,
+      "wind_speed_10m": 5.6
+     },
+     {
+      "apparent_temperature": 17.3,
+      "cloud_cover": 35,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 82,
+      "weather_code": 1,
+      "wind_gusts_10m": 14.8,
+      "wind_speed_10m": 5.0
+     },
+     {
+      "apparent_temperature": 17.2,
+      "cloud_cover": 40,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 82,
+      "weather_code": 1,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 5.0
+     },
+     {
+      "apparent_temperature": 17.0,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 82,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 16.4,
+      "cloud_cover": 7,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 83,
+      "weather_code": 1,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 1.1
+     },
+     {
+      "apparent_temperature": 15.5,
+      "cloud_cover": 4,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 83,
+      "weather_code": 0,
+      "wind_gusts_10m": 1.4,
+      "wind_speed_10m": 0.8
+     },
+     {
+      "apparent_temperature": 14.2,
+      "cloud_cover": 6,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 83,
+      "weather_code": 1,
+      "wind_gusts_10m": 2.5,
+      "wind_speed_10m": 1.8
+     },
+     {
+      "apparent_temperature": 13.3,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 83,
+      "weather_code": 0,
+      "wind_gusts_10m": 3.2,
+      "wind_speed_10m": 2.3
+     },
+     {
+      "apparent_temperature": 12.6,
+      "cloud_cover": 0,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 84,
+      "weather_code": 0,
+      "wind_gusts_10m": 3.2,
+      "wind_speed_10m": 2.4
+     },
+     {
+      "apparent_temperature": 11.2,
+      "cloud_cover": 0,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 84,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.8,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 10.6,
+      "cloud_cover": 0,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 84,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.1,
+      "wind_speed_10m": 3.2
+     },
+     {
+      "apparent_temperature": 9.7,
+      "cloud_cover": 0,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 85,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.7,
+      "wind_speed_10m": 3.3
+     }
+    ]
+   },
+   "123_115": {
+    "hours": [
+     {
+      "apparent_temperature": 15.0,
+      "cloud_cover": 0,
+      "dust": 26.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 37,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.0,
+      "wind_speed_10m": 11.6
+     },
+     {
+      "apparent_temperature": 14.8,
+      "cloud_cover": 0,
+      "dust": 23.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 37,
+      "weather_code": 0,
+      "wind_gusts_10m": 23.0,
+      "wind_speed_10m": 12.9
+     },
+     {
+      "apparent_temperature": 14.7,
+      "cloud_cover": 0,
+      "dust": 21.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 37,
+      "weather_code": 0,
+      "wind_gusts_10m": 24.1,
+      "wind_speed_10m": 13.5
+     },
+     {
+      "apparent_temperature": 14.4,
+      "cloud_cover": 0,
+      "dust": 17.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 24.1,
+      "wind_speed_10m": 12.7
+     },
+     {
+      "apparent_temperature": 14.0,
+      "cloud_cover": 0,
+      "dust": 13.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.0,
+      "wind_speed_10m": 9.8
+     },
+     {
+      "apparent_temperature": 13.2,
+      "cloud_cover": 0,
+      "dust": 10.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 16.9,
+      "wind_speed_10m": 6.0
+     },
+     {
+      "apparent_temperature": 12.3,
+      "cloud_cover": 0,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 4.3
+     },
+     {
+      "apparent_temperature": 11.5,
+      "cloud_cover": 0,
+      "dust": 10.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.4
+     },
+     {
+      "apparent_temperature": 10.7,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 10.2,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 38,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 5.0
+     },
+     {
+      "apparent_temperature": 9.8,
+      "cloud_cover": 33,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 38,
+      "weather_code": 1,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 5.5
+     },
+     {
+      "apparent_temperature": 9.6,
+      "cloud_cover": 40,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 38,
+      "weather_code": 1,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 6.4
+     }
+    ]
+   },
+   "123_118": {
+    "hours": [
+     {
+      "apparent_temperature": 14.1,
+      "cloud_cover": 22,
+      "dust": 21.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 54,
+      "weather_code": 1,
+      "wind_gusts_10m": 25.9,
+      "wind_speed_10m": 15.1
+     },
+     {
+      "apparent_temperature": 14.1,
+      "cloud_cover": 0,
+      "dust": 18.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 54,
+      "weather_code": 0,
+      "wind_gusts_10m": 27.4,
+      "wind_speed_10m": 15.7
+     },
+     {
+      "apparent_temperature": 14.2,
+      "cloud_cover": 0,
+      "dust": 15.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 27.0,
+      "wind_speed_10m": 14.8
+     },
+     {
+      "apparent_temperature": 14.1,
+      "cloud_cover": 0,
+      "dust": 15.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 25.2,
+      "wind_speed_10m": 13.7
+     },
+     {
+      "apparent_temperature": 13.8,
+      "cloud_cover": 4,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 23.0,
+      "wind_speed_10m": 11.1
+     },
+     {
+      "apparent_temperature": 12.9,
+      "cloud_cover": 0,
+      "dust": 13.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.6,
+      "wind_speed_10m": 9.7
+     },
+     {
+      "apparent_temperature": 11.9,
+      "cloud_cover": 0,
+      "dust": 12.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 9.0
+     },
+     {
+      "apparent_temperature": 11.4,
+      "cloud_cover": 0,
+      "dust": 12.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.8,
+      "wind_speed_10m": 7.9
+     },
+     {
+      "apparent_temperature": 10.9,
+      "cloud_cover": 0,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.0,
+      "wind_speed_10m": 7.2
+     },
+     {
+      "apparent_temperature": 10.5,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 7.4
+     },
+     {
+      "apparent_temperature": 9.9,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 8.4
+     },
+     {
+      "apparent_temperature": 9.5,
+      "cloud_cover": 34,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 55,
+      "weather_code": 1,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 8.2
+     }
+    ]
+   },
+   "123_124": {
+    "hours": [
+     {
+      "apparent_temperature": 16.7,
+      "cloud_cover": 45,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 89,
+      "weather_code": 2,
+      "wind_gusts_10m": 23.0,
+      "wind_speed_10m": 9.3
+     },
+     {
+      "apparent_temperature": 16.7,
+      "cloud_cover": 52,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 90,
+      "weather_code": 2,
+      "wind_gusts_10m": 24.1,
+      "wind_speed_10m": 9.6
+     },
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 65,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 90,
+      "weather_code": 2,
+      "wind_gusts_10m": 23.8,
+      "wind_speed_10m": 9.4
+     },
+     {
+      "apparent_temperature": 15.7,
+      "cloud_cover": 14,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 90,
+      "weather_code": 1,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 8.4
+     },
+     {
+      "apparent_temperature": 14.1,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 90,
+      "weather_code": 0,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 6.3
+     },
+     {
+      "apparent_temperature": 12.2,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 90,
+      "weather_code": 0,
+      "wind_gusts_10m": 13.0,
+      "wind_speed_10m": 5.5
+     },
+     {
+      "apparent_temperature": 11.0,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 90,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.8,
+      "wind_speed_10m": 4.8
+     },
+     {
+      "apparent_temperature": 9.8,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 90,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 4.6
+     },
+     {
+      "apparent_temperature": 8.8,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 90,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 4.4
+     },
+     {
+      "apparent_temperature": 8.1,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 91,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 7.4,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 91,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 6.9,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 92,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.0
+     }
+    ]
+   },
+   "124_119": {
+    "hours": [
+     {
+      "apparent_temperature": 15.2,
+      "cloud_cover": 44,
+      "dust": 28.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 75,
+      "weather_code": 2,
+      "wind_gusts_10m": 27.0,
+      "wind_speed_10m": 11.2
+     },
+     {
+      "apparent_temperature": 15.4,
+      "cloud_cover": 23,
+      "dust": 25.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 75,
+      "weather_code": 1,
+      "wind_gusts_10m": 25.6,
+      "wind_speed_10m": 11.0
+     },
+     {
+      "apparent_temperature": 15.3,
+      "cloud_cover": 0,
+      "dust": 21.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 76,
+      "weather_code": 0,
+      "wind_gusts_10m": 25.6,
+      "wind_speed_10m": 10.6
+     },
+     {
+      "apparent_temperature": 14.8,
+      "cloud_cover": 0,
+      "dust": 17.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 76,
+      "weather_code": 0,
+      "wind_gusts_10m": 24.5,
+      "wind_speed_10m": 10.1
+     },
+     {
+      "apparent_temperature": 14.7,
+      "cloud_cover": 0,
+      "dust": 16.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 77,
+      "weather_code": 0,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 6.8
+     },
+     {
+      "apparent_temperature": 14.7,
+      "cloud_cover": 29,
+      "dust": 16.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 77,
+      "weather_code": 1,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 3.5
+     },
+     {
+      "apparent_temperature": 14.1,
+      "cloud_cover": 42,
+      "dust": 15.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 77,
+      "weather_code": 1,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 12.3,
+      "cloud_cover": 39,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 78,
+      "weather_code": 1,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.5
+     },
+     {
+      "apparent_temperature": 11.6,
+      "cloud_cover": 32,
+      "dust": 12.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 78,
+      "weather_code": 1,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 11.2,
+      "cloud_cover": 21,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 78,
+      "weather_code": 1,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 5.5
+     },
+     {
+      "apparent_temperature": 11.0,
+      "cloud_cover": 0,
+      "dust": 10.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 78,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 10.5,
+      "cloud_cover": 50,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 77,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.9,
+      "wind_speed_10m": 6.0
+     }
+    ]
+   },
+   "124_120": {
+    "hours": [
+     {
+      "apparent_temperature": 15.3,
+      "cloud_cover": 45,
+      "dust": 13.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 64,
+      "weather_code": 2,
+      "wind_gusts_10m": 29.2,
+      "wind_speed_10m": 12.5
+     },
+     {
+      "apparent_temperature": 15.7,
+      "cloud_cover": 10,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 64,
+      "weather_code": 1,
+      "wind_gusts_10m": 27.7,
+      "wind_speed_10m": 11.4
+     },
+     {
+      "apparent_temperature": 15.5,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 25.2,
+      "wind_speed_10m": 11.0
+     },
+     {
+      "apparent_temperature": 14.8,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 23.8,
+      "wind_speed_10m": 10.2
+     },
+     {
+      "apparent_temperature": 13.6,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 21.6,
+      "wind_speed_10m": 6.2
+     },
+     {
+      "apparent_temperature": 12.2,
+      "cloud_cover": 0,
+      "dust": 15.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 12.0,
+      "cloud_cover": 0,
+      "dust": 14.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 65,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 2.5
+     },
+     {
+      "apparent_temperature": 9.9,
+      "cloud_cover": 6,
+      "dust": 13.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 65,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 5.1
+     },
+     {
+      "apparent_temperature": 8.2,
+      "cloud_cover": 24,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 66,
+      "weather_code": 1,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 7.5,
+      "cloud_cover": 0,
+      "dust": 10.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 66,
+      "weather_code": 0,
+      "wind_gusts_10m": 12.6,
+      "wind_speed_10m": 6.6
+     },
+     {
+      "apparent_temperature": 7.1,
+      "cloud_cover": 0,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 66,
+      "weather_code": 0,
+      "wind_gusts_10m": 14.0,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 6.7,
+      "cloud_cover": 26,
+      "dust": 10.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 66,
+      "weather_code": 1,
+      "wind_gusts_10m": 14.4,
+      "wind_speed_10m": 7.2
+     }
+    ]
+   },
+   "124_121": {
+    "hours": [
+     {
+      "apparent_temperature": 16.1,
+      "cloud_cover": 45,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 63,
+      "weather_code": 2,
+      "wind_gusts_10m": 27.0,
+      "wind_speed_10m": 11.6
+     },
+     {
+      "apparent_temperature": 16.1,
+      "cloud_cover": 45,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 63,
+      "weather_code": 2,
+      "wind_gusts_10m": 27.0,
+      "wind_speed_10m": 11.3
+     },
+     {
+      "apparent_temperature": 16.0,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 25.6,
+      "wind_speed_10m": 10.5
+     },
+     {
+      "apparent_temperature": 15.1,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 23.8,
+      "wind_speed_10m": 10.0
+     },
+     {
+      "apparent_temperature": 13.6,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 21.6,
+      "wind_speed_10m": 6.3
+     },
+     {
+      "apparent_temperature": 11.6,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 63,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.9,
+      "wind_speed_10m": 4.8
+     },
+     {
+      "apparent_temperature": 10.4,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.4,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 9.8,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 3.2
+     },
+     {
+      "apparent_temperature": 9.0,
+      "cloud_cover": 0,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 64,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.8,
+      "wind_speed_10m": 3.9
+     },
+     {
+      "apparent_temperature": 7.4,
+      "cloud_cover": 0,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 65,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 6.6,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 65,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 5.1
+     },
+     {
+      "apparent_temperature": 6.2,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 65,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 5.2
+     }
+    ]
+   },
+   "124_123": {
+    "hours": [
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 47,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 80,
+      "weather_code": 2,
+      "wind_gusts_10m": 25.9,
+      "wind_speed_10m": 10.5
+     },
+     {
+      "apparent_temperature": 16.4,
+      "cloud_cover": 65,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 80,
+      "weather_code": 2,
+      "wind_gusts_10m": 24.1,
+      "wind_speed_10m": 10.2
+     },
+     {
+      "apparent_temperature": 16.4,
+      "cloud_cover": 65,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 81,
+      "weather_code": 2,
+      "wind_gusts_10m": 22.7,
+      "wind_speed_10m": 9.5
+     },
+     {
+      "apparent_temperature": 15.9,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 81,
+      "weather_code": 0,
+      "wind_gusts_10m": 21.2,
+      "wind_speed_10m": 8.5
+     },
+     {
+      "apparent_temperature": 14.1,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 81,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.6,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 11.7,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 81,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 10.1,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 81,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.2,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 9.0,
+      "cloud_cover": 0,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 81,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 8.2,
+      "cloud_cover": 0,
+      "dust": 12.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 82,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 7.6,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 82,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 7.2,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 82,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 6.4,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 82,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.7,
+      "wind_speed_10m": 5.1
+     }
+    ]
+   },
+   "124_125": {
+    "hours": [
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 48,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 102,
+      "weather_code": 2,
+      "wind_gusts_10m": 21.6,
+      "wind_speed_10m": 7.6
+     },
+     {
+      "apparent_temperature": 16.8,
+      "cloud_cover": 64,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 102,
+      "weather_code": 2,
+      "wind_gusts_10m": 19.4,
+      "wind_speed_10m": 7.3
+     },
+     {
+      "apparent_temperature": 16.6,
+      "cloud_cover": 68,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 103,
+      "weather_code": 2,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 6.7
+     },
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 55,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 103,
+      "weather_code": 2,
+      "wind_gusts_10m": 16.9,
+      "wind_speed_10m": 5.3
+     },
+     {
+      "apparent_temperature": 14.9,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 103,
+      "weather_code": 0,
+      "wind_gusts_10m": 11.9,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 12.6,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 103,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 4.8
+     },
+     {
+      "apparent_temperature": 10.8,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 103,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.4,
+      "wind_speed_10m": 5.3
+     },
+     {
+      "apparent_temperature": 9.7,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 103,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.8,
+      "wind_speed_10m": 5.2
+     },
+     {
+      "apparent_temperature": 8.7,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 102,
+      "weather_code": 0,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 4.6
+     },
+     {
+      "apparent_temperature": 8.1,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 103,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 7.6,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 103,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 3.6
+     },
+     {
+      "apparent_temperature": 7.2,
+      "cloud_cover": 0,
+      "dust": 7.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 106,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 3.6
+     }
+    ]
+   },
+   "124_135": {
+    "hours": [
+     {
+      "apparent_temperature": 15.8,
+      "cloud_cover": 63,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.9,
+      "wind_speed_10m": 5.8
+     },
+     {
+      "apparent_temperature": 15.6,
+      "cloud_cover": 56,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 6.8
+     },
+     {
+      "apparent_temperature": 16.1,
+      "cloud_cover": 64,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 12.6,
+      "wind_speed_10m": 6.1
+     },
+     {
+      "apparent_temperature": 16.1,
+      "cloud_cover": 64,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.9,
+      "wind_speed_10m": 6.5
+     },
+     {
+      "apparent_temperature": 16.3,
+      "cloud_cover": 48,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 56,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 16.3,
+      "cloud_cover": 0,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 56,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 2.3
+     },
+     {
+      "apparent_temperature": 15.2,
+      "cloud_cover": 0,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 56,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.2
+     },
+     {
+      "apparent_temperature": 14.0,
+      "cloud_cover": 0,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.5
+     },
+     {
+      "apparent_temperature": 13.4,
+      "cloud_cover": 0,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 12.8,
+      "cloud_cover": 0,
+      "dust": 1.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 12.4,
+      "cloud_cover": 0,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 55,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.5,
+      "wind_speed_10m": 3.7
+     },
+     {
+      "apparent_temperature": 11.6,
+      "cloud_cover": 0,
+      "dust": 2.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 56,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.1,
+      "wind_speed_10m": 4.0
+     }
+    ]
+   },
+   "125_108": {
+    "hours": [
+     {
+      "apparent_temperature": 13.9,
+      "cloud_cover": 9,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 45,
+      "weather_code": 1,
+      "wind_gusts_10m": 37.1,
+      "wind_speed_10m": 17.8
+     },
+     {
+      "apparent_temperature": 13.6,
+      "cloud_cover": 23,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 45,
+      "weather_code": 1,
+      "wind_gusts_10m": 41.4,
+      "wind_speed_10m": 19.5
+     },
+     {
+      "apparent_temperature": 13.5,
+      "cloud_cover": 0,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 45,
+      "weather_code": 0,
+      "wind_gusts_10m": 41.0,
+      "wind_speed_10m": 18.3
+     },
+     {
+      "apparent_temperature": 13.7,
+      "cloud_cover": 5,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 45,
+      "weather_code": 0,
+      "wind_gusts_10m": 37.8,
+      "wind_speed_10m": 15.0
+     },
+     {
+      "apparent_temperature": 13.5,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 44,
+      "weather_code": 0,
+      "wind_gusts_10m": 30.6,
+      "wind_speed_10m": 10.1
+     },
+     {
+      "apparent_temperature": 12.1,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 45,
+      "weather_code": 0,
+      "wind_gusts_10m": 19.8,
+      "wind_speed_10m": 6.2
+     },
+     {
+      "apparent_temperature": 11.0,
+      "cloud_cover": 13,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 45,
+      "weather_code": 1,
+      "wind_gusts_10m": 12.2,
+      "wind_speed_10m": 5.7
+     },
+     {
+      "apparent_temperature": 10.0,
+      "cloud_cover": 100,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 45,
+      "weather_code": 3,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 6.6
+     },
+     {
+      "apparent_temperature": 9.5,
+      "cloud_cover": 29,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 45,
+      "weather_code": 1,
+      "wind_gusts_10m": 15.8,
+      "wind_speed_10m": 7.6
+     },
+     {
+      "apparent_temperature": 9.1,
+      "cloud_cover": 7,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 45,
+      "weather_code": 1,
+      "wind_gusts_10m": 19.1,
+      "wind_speed_10m": 9.5
+     },
+     {
+      "apparent_temperature": 8.6,
+      "cloud_cover": 14,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 45,
+      "weather_code": 1,
+      "wind_gusts_10m": 23.8,
+      "wind_speed_10m": 11.5
+     },
+     {
+      "apparent_temperature": 8.4,
+      "cloud_cover": 54,
+      "dust": 11.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 45,
+      "weather_code": 2,
+      "wind_gusts_10m": 24.8,
+      "wind_speed_10m": 12.2
+     }
+    ]
+   },
+   "125_127": {
+    "hours": [
+     {
+      "apparent_temperature": 16.7,
+      "cloud_cover": 70,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 5,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 68,
+      "weather_code": 2,
+      "wind_gusts_10m": 18.7,
+      "wind_speed_10m": 6.5
+     },
+     {
+      "apparent_temperature": 17.0,
+      "cloud_cover": 69,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 68,
+      "weather_code": 2,
+      "wind_gusts_10m": 16.9,
+      "wind_speed_10m": 5.1
+     },
+     {
+      "apparent_temperature": 16.9,
+      "cloud_cover": 76,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 69,
+      "weather_code": 2,
+      "wind_gusts_10m": 13.3,
+      "wind_speed_10m": 4.0
+     },
+     {
+      "apparent_temperature": 16.8,
+      "cloud_cover": 68,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 69,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 1.8
+     },
+     {
+      "apparent_temperature": 15.0,
+      "cloud_cover": 28,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 69,
+      "weather_code": 1,
+      "wind_gusts_10m": 5.0,
+      "wind_speed_10m": 3.2
+     },
+     {
+      "apparent_temperature": 13.4,
+      "cloud_cover": 3,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 69,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.0,
+      "wind_speed_10m": 3.1
+     },
+     {
+      "apparent_temperature": 12.2,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 69,
+      "weather_code": 0,
+      "wind_gusts_10m": 5.0,
+      "wind_speed_10m": 3.7
+     },
+     {
+      "apparent_temperature": 12.1,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 69,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.7,
+      "wind_speed_10m": 2.2
+     },
+     {
+      "apparent_temperature": 10.9,
+      "cloud_cover": 0,
+      "dust": 6.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 69,
+      "weather_code": 0,
+      "wind_gusts_10m": 4.7,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 9.1,
+      "cloud_cover": 0,
+      "dust": 8.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 69,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.1,
+      "wind_speed_10m": 4.5
+     },
+     {
+      "apparent_temperature": 8.8,
+      "cloud_cover": 0,
+      "dust": 9.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 7.6,
+      "cloud_cover": 0,
+      "dust": 10.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 70,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 4.7
+     }
+    ]
+   },
+   "125_129": {
+    "hours": [
+     {
+      "apparent_temperature": 16.1,
+      "cloud_cover": 57,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 8,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 74,
+      "weather_code": 2,
+      "wind_gusts_10m": 12.6,
+      "wind_speed_10m": 6.2
+     },
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 66,
+      "dust": 3.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 5,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 74,
+      "weather_code": 2,
+      "wind_gusts_10m": 11.5,
+      "wind_speed_10m": 5.5
+     },
+     {
+      "apparent_temperature": 16.2,
+      "cloud_cover": 67,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 75,
+      "weather_code": 2,
+      "wind_gusts_10m": 10.1,
+      "wind_speed_10m": 4.7
+     },
+     {
+      "apparent_temperature": 15.8,
+      "cloud_cover": 46,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 75,
+      "weather_code": 2,
+      "wind_gusts_10m": 8.3,
+      "wind_speed_10m": 5.1
+     },
+     {
+      "apparent_temperature": 15.2,
+      "cloud_cover": 63,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 75,
+      "weather_code": 2,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 5.2
+     },
+     {
+      "apparent_temperature": 14.5,
+      "cloud_cover": 47,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 75,
+      "weather_code": 2,
+      "wind_gusts_10m": 7.9,
+      "wind_speed_10m": 5.2
+     },
+     {
+      "apparent_temperature": 13.9,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 75,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.6,
+      "wind_speed_10m": 4.4
+     },
+     {
+      "apparent_temperature": 12.7,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       -0.03,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 75,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 5.9
+     },
+     {
+      "apparent_temperature": 12.0,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 75,
+      "weather_code": 0,
+      "wind_gusts_10m": 9.0,
+      "wind_speed_10m": 5.6
+     },
+     {
+      "apparent_temperature": 11.6,
+      "cloud_cover": 0,
+      "dust": 4.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 75,
+      "weather_code": 0,
+      "wind_gusts_10m": 8.6,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 11.5,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 75,
+      "weather_code": 0,
+      "wind_gusts_10m": 7.2,
+      "wind_speed_10m": 4.1
+     },
+     {
+      "apparent_temperature": 11.0,
+      "cloud_cover": 0,
+      "dust": 5.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 75,
+      "weather_code": 0,
+      "wind_gusts_10m": 6.8,
+      "wind_speed_10m": 4.6
+     }
+    ]
+   },
+   "96_131": {
+    "hours": [
+     {
+      "apparent_temperature": 21.5,
+      "cloud_cover": 2,
+      "dust": 38.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797073200,
+      "us_aqi": 62,
+      "weather_code": 0,
+      "wind_gusts_10m": 28.4,
+      "wind_speed_10m": 11.5
+     },
+     {
+      "apparent_temperature": 22.0,
+      "cloud_cover": 2,
+      "dust": 47.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797076800,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 25.6,
+      "wind_speed_10m": 10.0
+     },
+     {
+      "apparent_temperature": 21.8,
+      "cloud_cover": 0,
+      "dust": 58.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797080400,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 23.0,
+      "wind_speed_10m": 10.8
+     },
+     {
+      "apparent_temperature": 20.7,
+      "cloud_cover": 0,
+      "dust": 70.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797084000,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 24.8,
+      "wind_speed_10m": 13.4
+     },
+     {
+      "apparent_temperature": 19.5,
+      "cloud_cover": 1,
+      "dust": 76.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797087600,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 24.8,
+      "wind_speed_10m": 11.2
+     },
+     {
+      "apparent_temperature": 18.3,
+      "cloud_cover": 0,
+      "dust": 69.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797091200,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.4,
+      "wind_speed_10m": 10.3
+     },
+     {
+      "apparent_temperature": 17.4,
+      "cloud_cover": 0,
+      "dust": 56.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797094800,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 10.6
+     },
+     {
+      "apparent_temperature": 16.4,
+      "cloud_cover": 0,
+      "dust": 46.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797098400,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 17.3,
+      "wind_speed_10m": 9.9
+     },
+     {
+      "apparent_temperature": 15.1,
+      "cloud_cover": 0,
+      "dust": 39.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797102000,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.7,
+      "wind_speed_10m": 11.5
+     },
+     {
+      "apparent_temperature": 14.0,
+      "cloud_cover": 0,
+      "dust": 35.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797105600,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.9,
+      "wind_speed_10m": 12.6
+     },
+     {
+      "apparent_temperature": 13.3,
+      "cloud_cover": 0,
+      "dust": 48.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797109200,
+      "us_aqi": 61,
+      "weather_code": 0,
+      "wind_gusts_10m": 20.5,
+      "wind_speed_10m": 11.1
+     },
+     {
+      "apparent_temperature": 12.2,
+      "cloud_cover": 6,
+      "dust": 93.0,
+      "precipitation": 0.0,
+      "precipitation_probability": 0,
+      "rain_models": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "t": 1797112800,
+      "us_aqi": 62,
+      "weather_code": 0,
+      "wind_gusts_10m": 18.4,
+      "wind_speed_10m": 11.4
+     }
+    ]
+   }
+  },
+  "fetched": 1797074326
+ },
+ "health": {
+  "earthquakes": {
+   "error": null,
+   "last_error_at": null,
+   "ok": 1797076726
+  },
+  "ema": {
+   "error": null,
+   "last_error_at": null,
+   "ok": 1797076726
+  },
+  "open-meteo": {
+   "error": null,
+   "last_error_at": 1796658790,
+   "ok": 1797074326
+  },
+  "rain-reports": {
+   "error": null,
+   "last_error_at": 1796735360,
+   "ok": 1797076726
+  },
+  "rain-reports-clean": {
+   "error": null,
+   "last_error_at": null,
+   "ok": 1797076726
+  }
+ },
+ "last_run": {
+  "at": 1797076726,
+  "dry_run": false,
+  "events": 10,
+  "pushed": 0
+ },
+ "reports_cleaned": 1797076726,
+ "sent": {
+  "dust_sensitive:104_130:1797080400": 1797080626,
+  "dust_sensitive:106_126:1797066000": 1797077913,
+  "dust_sensitive:108_124:1797069600": 1797080626,
+  "dust_sensitive:112_123:1797069600": 1797080626,
+  "dust_sensitive:116_124:1797069600": 1797080626,
+  "dust_sensitive:117_123:1797076800": 1797084226,
+  "dust_sensitive:120_124:1797073200": 1797084526,
+  "dust_sensitive:120_125:1797073200": 1797084526,
+  "dust_sensitive:122_126:1797066000": 1797077013,
+  "dust_sensitive:124_125:1797066000": 1797077013,
+  "episode:dust_sensitive:104_130": 1797080626,
+  "episode:dust_sensitive:106_126": 1797077913,
+  "episode:dust_sensitive:108_124": 1797080626,
+  "episode:dust_sensitive:112_123": 1797080626,
+  "episode:dust_sensitive:116_124": 1797080626,
+  "episode:dust_sensitive:117_123": 1797084226,
+  "episode:dust_sensitive:120_124": 1797084526,
+  "episode:dust_sensitive:120_125": 1797084526,
+  "episode:dust_sensitive:122_126": 1797077013,
+  "episode:dust_sensitive:124_125": 1797077013
+ }
+}

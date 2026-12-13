@@ -79,6 +79,9 @@ def run(now: int) -> int:
         crowd = checked("rain-reports", lambda: reports.recent(push.token, now))
         if crowd:
             events += rules.crowd_events(crowd, now)
+        tests = checked("push-tests", lambda: reports.take_push_tests(push.token, now))
+        for t in tests or []:
+            push.send_to_device(test_event("device", now), t["token"])
         if now - state.get("reports_cleaned", 0) >= HOUR_S:
             if checked("rain-reports-clean", lambda: reports.clean(push.token, now)) is not None:
                 state["reports_cleaned"] = now

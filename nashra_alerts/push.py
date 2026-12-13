@@ -39,9 +39,13 @@ class Push:
             ok = self._post(message) and ok
         return ok
 
+    def send_to_device(self, event: Event, token: str) -> bool:
+        """One Android data message to one device: the app's «اختبار وصول التنبيه»."""
+        return self._post({"token": token, "data": data(event), "android": {"priority": "high", "ttl": "900s"}})
+
     def _post(self, message: dict) -> bool:
         if self.dry_run:
-            print("DRY RUN", json.dumps({"condition": message["condition"], "kind": message.get("data", {}).get("kind")}, ensure_ascii=False))
+            print("DRY RUN", json.dumps({"condition": message.get("condition", "device"), "kind": message.get("data", {}).get("kind")}, ensure_ascii=False))
             return True
         req = urllib.request.Request(
             f"https://fcm.googleapis.com/v1/projects/{PROJECT_ID}/messages:send",
@@ -53,7 +57,7 @@ class Push:
             with urllib.request.urlopen(req, timeout=30) as resp:
                 return 200 <= resp.status < 300
         except Exception as e:  # noqa: BLE001 - one failed send is retried next run
-            print(f"FCM send failed for {message['condition']}: {e}")
+            print(f"FCM send failed for {message.get('condition', 'a device')}: {e}")
             return False
 
 
@@ -66,8 +70,8 @@ def condition(event: Event, platform: str, lang: str | None = None) -> str:
     return " && ".join(parts)
 
 
-def messages(event: Event) -> list[dict]:
-    data = {
+def data(event: Event) -> dict:
+    return {
         "key": event.key,
         "kind": event.kind,
         "level": event.level,
@@ -79,9 +83,13 @@ def messages(event: Event) -> list[dict]:
         "expires": str(event.expires),
         "source": event.source,
     }
+
+
+def messages(event: Event) -> list[dict]:
+    data_ = data(event)
     android = {
         "condition": condition(event, "android"),
-        "data": data,
+        "data": data_,
         "android": {"priority": "high", "ttl": "3600s"},
     }
     ios = []
@@ -91,7 +99,7 @@ def messages(event: Event) -> list[dict]:
         ios.append(
             {
                 "condition": condition(event, "ios", lang),
-                "data": data,
+                "data": data_,
                 "apns": {
                     "headers": {
                         "apns-priority": "10" if event.level == "critical" else "5",
